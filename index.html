@@ -3,35 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Slimme Examenplanner</title>
-    <!-- Tailwind CSS voor moderne styling -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Lucide Icons voor strakke iconen -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <style>
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: #F8FAFC; /* Blauw/Witte achtergrond */
-        }
-        /* Custom scrollbar voor een strakke look */
-        ::-webkit-scrollbar {
-            width: 6px;
-            height: 6px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #f1f5f9;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #cbd5e1;
-            border-radius: 9999px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #94a3b8;
-        }
-        .fade-in {
-            animation: fadeIn 0.3s ease-in-out;
     <title>Slimme Examenplanner — iPhone 16</title>
     <!-- Tailwind CSS voor moderne styling -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -40,26 +11,36 @@
     <!-- Lucide Icons voor strakke iconen -->
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
+        :root {
+            /* 60-30-10 Kleurensysteem */
+            --color-60-bg: #faf7f2;       /* 60% Wit / Warm Beige (hoofdachtergrond) */
+            --color-60-surface: #ffffff;  /* 60% Helder Wit (kaarten & invoervelden) */
+            --color-60-beige: #f3ece1;    /* 60% Zacht Beige (secundaire vlakken) */
+            --color-30-red: #bf4342;      /* 30% Rood (primaire kleur: knoppen, headers, accenten) */
+            --color-10-dark-red: #8c1c13; /* 10% Donkerder Rood (diepe accenten & tekst) */
+        }
+
         /* Pure iPhone 16 MVP Styling (393px viewport focus) */
         html, body {
             font-family: 'Inter', sans-serif;
-            background-color: #E2E8F0;
+            background-color: var(--color-60-beige);
+            color: var(--color-10-dark-red);
             margin: 0;
             padding: 0;
             -webkit-tap-highlight-color: transparent;
             overscroll-behavior-y: none;
         }
-        /* iPhone 16 App Container */
+        /* iPhone 16 App Container (60% Wit/Beige) */
         #iphone16-shell {
             width: 100%;
             max-width: 393px;
             min-height: 100dvh;
             margin: 0 auto;
-            background-color: #F8FAFC;
+            background-color: var(--color-60-bg);
             position: relative;
             display: flex;
             flex-direction: column;
-            box-shadow: 0 0 40px rgba(15, 23, 42, 0.12);
+            box-shadow: 0 0 40px rgba(140, 28, 19, 0.12);
         }
         .fade-in {
             animation: fadeIn 0.25s ease-out;
@@ -78,67 +59,67 @@
         }
     </style>
 </head>
-<body class="text-slate-800 antialiased">
+<body class="text-[var(--color-10-dark-red)] antialiased">
 
     <!-- IPHONE 16 APP SHELL -->
     <div id="iphone16-shell">
 
         <!-- INLOGSCHERM OVERLAY (iPhone 16) -->
-        <div id="login-screen" class="fixed inset-0 bg-slate-900/70 backdrop-blur-sm z-50 flex items-end justify-center">
-            <div class="bg-white rounded-t-3xl shadow-2xl w-full max-w-[393px] p-6 pb-9 border-t border-slate-100 fade-in max-h-[92dvh] overflow-y-auto no-scrollbar">
+        <div id="login-screen" class="fixed inset-0 bg-[var(--color-10-dark-red)]/70 backdrop-blur-sm z-50 flex items-end justify-center">
+            <div class="bg-[var(--color-60-bg)] rounded-t-3xl shadow-2xl w-full max-w-[393px] p-6 pb-9 border-t-2 border-[var(--color-30-red)] fade-in max-h-[92dvh] overflow-y-auto no-scrollbar">
                 <!-- iOS Grabber Pill -->
-                <div class="w-10 h-1 bg-slate-200 rounded-full mx-auto mb-5"></div>
+                <div class="w-10 h-1 bg-[var(--color-30-red)]/40 rounded-full mx-auto mb-5"></div>
 
                 <!-- Header van inlogscherm -->
                 <div class="flex flex-col items-center text-center mb-5">
-                    <div class="bg-blue-600 text-white p-3 rounded-2xl shadow-md mb-2.5">
+                    <div class="bg-[var(--color-30-red)] text-white p-3 rounded-2xl shadow-md mb-2.5">
                         <i data-lucide="graduation-cap" class="w-7 h-7"></i>
                     </div>
-                    <h2 class="text-xl font-extrabold text-slate-900">Welkom bij StudyFlow</h2>
-                    <p class="text-xs text-slate-500 mt-1">Stel je profiel in voor je iPhone examenplanner.</p>
+                    <h2 class="text-xl font-extrabold text-[var(--color-10-dark-red)]">Welkom bij StudyFlow</h2>
+                    <p class="text-xs text-[var(--color-10-dark-red)]/75 mt-1">Stel je profiel in voor je iPhone examenplanner.</p>
                 </div>
 
                 <form id="login-form" class="space-y-3.5">
                     <!-- Naam -->
                     <div>
-                        <label for="login-name" class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-1">Jouw Voornaam *</label>
+                        <label for="login-name" class="block text-[11px] font-bold text-[var(--color-10-dark-red)] uppercase tracking-wider mb-1">Jouw Voornaam *</label>
                         <div class="relative">
-                            <i data-lucide="user" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5"></i>
+                            <i data-lucide="user" class="w-4 h-4 text-[var(--color-30-red)] absolute left-3.5 top-3.5"></i>
                             <input type="text" id="login-name" required placeholder="Bijv. Lisa of Daan"
-                                class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-base focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                                class="w-full pl-10 pr-4 py-3 bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/30 rounded-2xl text-base text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)] transition">
                         </div>
                     </div>
 
                     <!-- E-mailadres / Telefoonnummer -->
                     <div>
-                        <label for="login-contact" class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-1">E-mail of 06-nummer *</label>
+                        <label for="login-contact" class="block text-[11px] font-bold text-[var(--color-10-dark-red)] uppercase tracking-wider mb-1">E-mail of 06-nummer *</label>
                         <div class="relative">
-                            <i data-lucide="mail" class="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5"></i>
+                            <i data-lucide="mail" class="w-4 h-4 text-[var(--color-30-red)] absolute left-3.5 top-3.5"></i>
                             <input type="text" id="login-contact" required placeholder="naam@school.nl of 06-12345678"
-                                class="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-2xl text-base focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                                class="w-full pl-10 pr-4 py-3 bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/30 rounded-2xl text-base text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)] transition">
                         </div>
                     </div>
 
                     <!-- Leer-berichtjes / Herinneringen -->
-                    <div class="p-3.5 bg-slate-50 rounded-2xl border border-slate-200 space-y-3">
+                    <div class="p-3.5 bg-[var(--color-60-surface)] rounded-2xl border border-[var(--color-30-red)]/25 space-y-3">
                         <label class="flex items-center justify-between cursor-pointer py-0.5">
                             <div class="flex items-center gap-2.5">
-                                <i data-lucide="bell-ring" class="w-5 h-5 text-blue-600 flex-shrink-0"></i>
+                                <i data-lucide="bell-ring" class="w-5 h-5 text-[var(--color-30-red)] flex-shrink-0"></i>
                                 <div>
-                                    <p class="text-sm font-bold text-slate-800">Leer-berichtjes</p>
-                                    <p class="text-[11px] text-slate-500">Melding wanneer je moet leren</p>
+                                    <p class="text-sm font-bold text-[var(--color-10-dark-red)]">Leer-berichtjes</p>
+                                    <p class="text-[11px] text-[var(--color-10-dark-red)]/70">Melding wanneer je moet leren</p>
                                 </div>
                             </div>
-                            <input type="checkbox" id="login-notifications" checked class="w-5 h-5 accent-blue-600 rounded cursor-pointer">
+                            <input type="checkbox" id="login-notifications" checked class="w-5 h-5 accent-[var(--color-30-red)] rounded cursor-pointer">
                         </label>
                         
-                        <div id="reminder-time-box" class="pt-2.5 border-t border-slate-200/80 flex items-center justify-between">
-                            <label for="reminder-time" class="text-xs font-semibold text-slate-600">Voorkeurstijd:</label>
-                            <input type="time" id="reminder-time" value="16:00" class="px-3 py-1.5 bg-white border border-slate-200 rounded-xl text-sm font-bold text-slate-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        <div id="reminder-time-box" class="pt-2.5 border-t border-[var(--color-60-beige)] flex items-center justify-between">
+                            <label for="reminder-time" class="text-xs font-semibold text-[var(--color-10-dark-red)]">Voorkeurstijd:</label>
+                            <input type="time" id="reminder-time" value="16:00" class="px-3 py-1.5 bg-[var(--color-60-beige)] border border-[var(--color-30-red)]/30 rounded-xl text-sm font-bold text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)]">
                         </div>
                     </div>
 
-                    <button type="submit" class="w-full bg-blue-600 active:bg-blue-700 text-white font-bold py-3.5 px-4 rounded-2xl shadow-md transition flex items-center justify-center gap-2 mt-2 text-base">
+                    <button type="submit" class="w-full bg-[var(--color-30-red)] active:bg-[var(--color-10-dark-red)] text-white font-bold py-3.5 px-4 rounded-2xl shadow-md transition flex items-center justify-center gap-2 mt-2 text-base">
                         <span>Opslaan & Starten</span>
                         <i data-lucide="arrow-right" class="w-5 h-5"></i>
                     </button>
@@ -146,20 +127,20 @@
             </div>
         </div>
 
-        <!-- iPhone 16 Top App Bar -->
-        <header class="bg-white/95 backdrop-blur-md border-b border-slate-200/80 sticky top-0 z-30 px-4 h-14 flex items-center justify-between">
+        <!-- iPhone 16 Top App Bar (60% Wit/Beige met 30% Rood accent) -->
+        <header class="bg-[var(--color-60-bg)]/95 backdrop-blur-md border-b border-[var(--color-30-red)]/20 sticky top-0 z-30 px-4 h-14 flex items-center justify-between">
             <div class="flex items-center gap-2.5">
-                <div class="bg-blue-600 text-white p-1.5 rounded-xl shadow-sm">
+                <div class="bg-[var(--color-30-red)] text-white p-1.5 rounded-xl shadow-sm">
                     <i data-lucide="graduation-cap" class="w-5 h-5"></i>
                 </div>
-                <h1 class="text-lg font-extrabold text-slate-900 tracking-tight">StudyFlow</h1>
+                <h1 class="text-lg font-extrabold text-[var(--color-10-dark-red)] tracking-tight">StudyFlow</h1>
             </div>
             <div class="flex items-center gap-1.5">
-                <button onclick="clearAllData()" class="p-2.5 text-slate-500 active:text-rose-600 active:bg-rose-50 rounded-xl transition" title="Alles wissen">
+                <button onclick="clearAllData()" class="p-2.5 text-[var(--color-10-dark-red)]/70 active:text-[var(--color-10-dark-red)] active:bg-[var(--color-60-beige)] rounded-xl transition" title="Alles wissen">
                     <i data-lucide="trash-2" class="w-4 h-4"></i>
                 </button>
-                <button onclick="logoutUser()" class="text-xs font-semibold text-slate-700 bg-slate-100 active:bg-slate-200 px-3 py-2 rounded-xl transition flex items-center gap-1.5">
-                    <i data-lucide="user-cog" class="w-3.5 h-3.5"></i>
+                <button onclick="logoutUser()" class="text-xs font-semibold text-[var(--color-10-dark-red)] bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/25 active:bg-[var(--color-60-beige)] px-3 py-2 rounded-xl transition flex items-center gap-1.5 shadow-sm">
+                    <i data-lucide="user-cog" class="w-3.5 h-3.5 text-[var(--color-30-red)]"></i>
                     <span>Profiel</span>
                 </button>
             </div>
@@ -168,131 +149,131 @@
         <!-- Notificatie / Meldingen container (iPhone Dynamic Island stijl) -->
         <div id="toast-container" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 flex flex-col gap-2 w-full max-w-[361px] pointer-events-none"></div>
 
-        <!-- Zwevende Studie Timer Sheet (iPhone 16) -->
-        <div id="study-timer-widget" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 w-full max-w-[361px] bg-slate-900 text-white p-4 rounded-3xl shadow-2xl border border-slate-700 z-40 fade-in">
+        <!-- Zwevende Studie Timer Sheet (30% Rood & 10% Donkerder Rood) -->
+        <div id="study-timer-widget" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 w-full max-w-[361px] bg-[var(--color-10-dark-red)] text-white p-4 rounded-3xl shadow-2xl border border-[var(--color-30-red)] z-40 fade-in">
             <div class="flex items-start justify-between gap-2 mb-2.5">
                 <div class="min-w-0">
                     <div class="flex items-center gap-1.5">
-                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                        <span id="timer-subject-badge" class="text-[10px] font-bold uppercase tracking-wider text-blue-300 truncate">Vaknaam</span>
+                        <span class="w-2 h-2 rounded-full bg-[var(--color-60-beige)] animate-pulse"></span>
+                        <span id="timer-subject-badge" class="text-[10px] font-bold uppercase tracking-wider text-[var(--color-60-beige)] truncate">Vaknaam</span>
                     </div>
                     <h4 id="timer-topic-title" class="font-bold text-xs text-white truncate mt-0.5">Onderwerp om te leren</h4>
                 </div>
-                <button onclick="closeStudyTimer()" class="text-slate-400 active:text-white p-1.5 rounded-xl">
+                <button onclick="closeStudyTimer()" class="text-[var(--color-60-beige)]/80 active:text-white p-1.5 rounded-xl">
                     <i data-lucide="x" class="w-4 h-4"></i>
                 </button>
             </div>
 
             <!-- Aftelklok Display -->
-            <div class="bg-slate-800/90 rounded-2xl py-3 px-4 text-center border border-slate-700/80 mb-3">
+            <div class="bg-white/10 rounded-2xl py-3 px-4 text-center border border-white/15 mb-3">
                 <div id="timer-display" class="text-3xl font-black tracking-wider font-mono text-white">50:00</div>
-                <p id="timer-status-text" class="text-[11px] text-slate-400 mt-0.5">Klaar om te starten</p>
+                <p id="timer-status-text" class="text-[11px] text-[var(--color-60-beige)] mt-0.5">Klaar om te starten</p>
             </div>
 
             <!-- Timer Bedieningsknoppen -->
             <div class="grid grid-cols-3 gap-2">
-                <button id="timer-toggle-btn" onclick="toggleTimerRunning()" class="col-span-2 bg-blue-600 active:bg-blue-500 text-white font-bold py-2.5 px-3 rounded-xl text-xs transition flex items-center justify-center gap-1.5">
+                <button id="timer-toggle-btn" onclick="toggleTimerRunning()" class="col-span-2 bg-[var(--color-30-red)] active:opacity-90 text-white font-bold py-2.5 px-3 rounded-xl text-xs transition flex items-center justify-center gap-1.5">
                     <i data-lucide="play" class="w-4 h-4"></i>
                     <span>Start Timer</span>
                 </button>
-                <button onclick="resetStudyTimer()" class="bg-slate-800 active:bg-slate-700 text-slate-200 font-semibold py-2.5 px-3 rounded-xl text-xs transition flex items-center justify-center gap-1 border border-slate-700">
+                <button onclick="resetStudyTimer()" class="bg-white/10 active:bg-white/20 text-white font-semibold py-2.5 px-3 rounded-xl text-xs transition flex items-center justify-center gap-1 border border-white/20">
                     <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
                     <span>Reset</span>
                 </button>
             </div>
-            <button id="timer-complete-btn" onclick="completeCurrentTimerTask()" class="w-full mt-2 bg-emerald-600/20 active:bg-emerald-600/30 text-emerald-300 border border-emerald-500/30 font-semibold py-2 px-3 rounded-xl text-xs transition flex items-center justify-center gap-1.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+            <button id="timer-complete-btn" onclick="completeCurrentTimerTask()" class="w-full mt-2 bg-[var(--color-60-surface)] active:bg-[var(--color-60-beige)] text-[var(--color-10-dark-red)] font-bold py-2 px-3 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-sm">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-[var(--color-30-red)]"></i>
                 <span>Taak afronden & afvinken</span>
             </button>
         </div>
 
-        <!-- Hoofdinhoud (met ruimte voor onderste tabbalk) -->
+        <!-- Hoofdinhoud (60% Wit/Beige ruimte) -->
         <main class="flex-grow px-4 pt-4 pb-24">
             
-            <!-- Slim Leer-Berichtje Banner -->
-            <div id="study-reminder-banner" class="hidden mb-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white p-4 rounded-2xl shadow-md space-y-3 fade-in">
+            <!-- Slim Leer-Berichtje Banner (30% Rood) -->
+            <div id="study-reminder-banner" class="hidden mb-4 bg-[var(--color-30-red)] text-white p-4 rounded-2xl shadow-md space-y-3 fade-in border border-[var(--color-10-dark-red)]/30">
                 <div class="flex items-start justify-between gap-2">
                     <div class="flex items-start gap-3">
-                        <div class="bg-white/20 p-2 rounded-xl flex-shrink-0 mt-0.5">
+                        <div class="bg-[var(--color-10-dark-red)]/40 p-2 rounded-xl flex-shrink-0 mt-0.5">
                             <i data-lucide="bell-ring" class="w-5 h-5 text-white"></i>
                         </div>
                         <div>
-                            <span id="reminder-banner-time" class="text-[10px] text-blue-100 font-semibold block"></span>
+                            <span id="reminder-banner-time" class="text-[10px] text-white/85 font-semibold block"></span>
                             <h3 id="reminder-banner-title" class="font-bold text-sm mt-0.5">Tijd om te leren!</h3>
-                            <p id="reminder-banner-text" class="text-xs text-blue-100 mt-0.5 leading-relaxed">Je hebt vandaag geplande leertaken klaarstaan.</p>
+                            <p id="reminder-banner-text" class="text-xs text-white/90 mt-0.5 leading-relaxed">Je hebt vandaag geplande leertaken klaarstaan.</p>
                         </div>
                     </div>
-                    <button onclick="document.getElementById('study-reminder-banner').classList.add('hidden')" class="text-white/70 active:text-white p-1">
+                    <button onclick="document.getElementById('study-reminder-banner').classList.add('hidden')" class="text-white/80 active:text-white p-1">
                         <i data-lucide="x" class="w-4 h-4"></i>
                     </button>
                 </div>
-                <button onclick="switchPage('planning')" class="w-full bg-white text-blue-600 active:bg-blue-50 font-bold text-xs py-2.5 rounded-xl shadow-sm transition">
+                <button onclick="switchPage('planning')" class="w-full bg-[var(--color-60-surface)] text-[var(--color-10-dark-red)] active:bg-[var(--color-60-beige)] font-bold text-xs py-2.5 rounded-xl shadow-sm transition">
                     Start met leren
                 </button>
             </div>
 
             <!-- PAGINA: HOME (iPhone 16) -->
             <div id="page-home" class="page-section space-y-4 fade-in">
-                <!-- Hero Sectie -->
-                <div class="bg-blue-600 rounded-3xl shadow-sm border border-blue-700 p-6 text-white text-center relative overflow-hidden">
+                <!-- Hero Sectie (30% Rood met 10% Donkerder Rood accenten) -->
+                <div class="bg-[var(--color-30-red)] rounded-3xl shadow-md border border-[var(--color-10-dark-red)] p-6 text-white text-center relative overflow-hidden">
                     <div class="relative z-10">
                         <h2 class="text-3xl font-extrabold mb-2 tracking-tight">
-                            Hi, <span id="user-name" contenteditable="true" class="border-b-2 border-dashed border-blue-300 focus:outline-none cursor-text" onblur="saveName()">Student</span>! 👋
+                            Hi, <span id="user-name" contenteditable="true" class="border-b-2 border-dashed border-[var(--color-60-beige)] focus:outline-none cursor-text" onblur="saveName()">Student</span>! 👋
                         </h2>
-                        <p class="text-blue-100 mb-6 text-xs leading-relaxed">
+                        <p class="text-[var(--color-60-beige)] mb-6 text-xs leading-relaxed">
                             Wat gaan we vandaag doen? Kies hieronder je actie.
                         </p>
                         
                         <!-- Mobiele Actieknoppen -->
                         <div class="grid grid-cols-2 gap-3">
-                            <button onclick="switchPage('vakken')" class="bg-white active:bg-blue-50 text-slate-800 p-4 rounded-2xl shadow-md transition flex flex-col items-center gap-2 text-center">
-                                <div class="w-11 h-11 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                            <button onclick="switchPage('vakken')" class="bg-[var(--color-60-surface)] active:bg-[var(--color-60-beige)] text-[var(--color-10-dark-red)] p-4 rounded-2xl shadow-md transition flex flex-col items-center gap-2 text-center">
+                                <div class="w-11 h-11 bg-[var(--color-30-red)]/15 text-[var(--color-30-red)] rounded-full flex items-center justify-center">
                                     <i data-lucide="plus" class="w-6 h-6"></i>
                                 </div>
                                 <div>
-                                    <h3 class="font-bold text-sm text-slate-900">Toevoegen</h3>
-                                    <p class="text-[11px] text-slate-500 mt-0.5">Nieuw vak</p>
+                                    <h3 class="font-bold text-sm text-[var(--color-10-dark-red)]">Toevoegen</h3>
+                                    <p class="text-[11px] text-[var(--color-10-dark-red)]/70 mt-0.5">Nieuw vak</p>
                                 </div>
                             </button>
                             
-                            <button onclick="switchPage('planning')" class="bg-blue-700 active:bg-blue-800 text-white p-4 rounded-2xl shadow-md transition flex flex-col items-center gap-2 text-center border border-blue-500">
-                                <div class="w-11 h-11 bg-blue-600 text-white rounded-full flex items-center justify-center border border-blue-400">
+                            <button onclick="switchPage('planning')" class="bg-[var(--color-10-dark-red)] active:opacity-90 text-white p-4 rounded-2xl shadow-md transition flex flex-col items-center gap-2 text-center border border-white/15">
+                                <div class="w-11 h-11 bg-[var(--color-30-red)] text-white rounded-full flex items-center justify-center">
                                     <i data-lucide="calendar" class="w-6 h-6"></i>
                                 </div>
                                 <div>
                                     <h3 class="font-bold text-sm">Planning</h3>
-                                    <p class="text-[11px] text-blue-200 mt-0.5">Bekijk schema</p>
+                                    <p class="text-[11px] text-[var(--color-60-beige)] mt-0.5">Bekijk schema</p>
                                 </div>
                             </button>
                         </div>
                     </div>
                 </div>
 
-                <!-- Eerstvolgende examen -->
-                <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-200">
-                    <h3 class="text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
-                        <i data-lucide="bell" class="w-4 h-4 text-rose-500"></i> Eerstvolgende Examen
+                <!-- Eerstvolgende examen (60% Wit/Beige kaart) -->
+                <div class="bg-[var(--color-60-surface)] p-4 rounded-2xl shadow-sm border border-[var(--color-30-red)]/20">
+                    <h3 class="text-sm font-bold text-[var(--color-10-dark-red)] mb-3 flex items-center gap-2">
+                        <i data-lucide="bell" class="w-4 h-4 text-[var(--color-30-red)]"></i> Eerstvolgende Examen
                     </h3>
                     <div id="home-next-exam" class="text-center">
-                        <div class="p-3.5 bg-slate-50 rounded-xl border border-slate-100">
-                            <p class="text-xs text-slate-500">Nog geen examens gepland.</p>
+                        <div class="p-3.5 bg-[var(--color-60-beige)] rounded-xl border border-[var(--color-30-red)]/15">
+                            <p class="text-xs text-[var(--color-10-dark-red)]/75">Nog geen examens gepland.</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- Voortgang -->
-                <div class="bg-white p-4 rounded-2xl shadow-sm border border-slate-200">
-                    <h3 class="text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
-                        <i data-lucide="bar-chart-2" class="w-4 h-4 text-blue-600"></i> Jouw Voortgang
+                <!-- Voortgang (60% Wit/Beige kaart) -->
+                <div class="bg-[var(--color-60-surface)] p-4 rounded-2xl shadow-sm border border-[var(--color-30-red)]/20">
+                    <h3 class="text-sm font-bold text-[var(--color-10-dark-red)] mb-3 flex items-center gap-2">
+                        <i data-lucide="bar-chart-2" class="w-4 h-4 text-[var(--color-30-red)]"></i> Jouw Voortgang
                     </h3>
                     <div class="grid grid-cols-2 gap-3">
-                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
-                            <span class="block text-[11px] font-medium text-slate-500">Vakken</span>
-                            <span id="home-stat-subjects" class="text-lg font-extrabold text-slate-900">0</span>
+                        <div class="p-3 bg-[var(--color-60-beige)] rounded-xl border border-[var(--color-30-red)]/15">
+                            <span class="block text-[11px] font-medium text-[var(--color-10-dark-red)]/75">Vakken</span>
+                            <span id="home-stat-subjects" class="text-lg font-extrabold text-[var(--color-10-dark-red)]">0</span>
                         </div>
-                        <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
-                            <span class="block text-[11px] font-medium text-slate-500">Afgerond</span>
-                            <span id="home-stat-done" class="text-lg font-extrabold text-slate-900">0 / 0</span>
+                        <div class="p-3 bg-[var(--color-60-beige)] rounded-xl border border-[var(--color-30-red)]/15">
+                            <span class="block text-[11px] font-medium text-[var(--color-10-dark-red)]/75">Afgerond</span>
+                            <span id="home-stat-done" class="text-lg font-extrabold text-[var(--color-30-red)]">0 / 0</span>
                         </div>
                     </div>
                 </div>
@@ -302,40 +283,40 @@
             <div id="page-planning" class="page-section hidden space-y-4 fade-in">
                 <!-- Compacte 3-koloms mobiele statistieken -->
                 <div id="stats-bar" class="grid grid-cols-3 gap-2.5">
-                    <div class="bg-white p-3 rounded-2xl border border-slate-200 shadow-sm text-center">
-                        <p class="text-[10px] text-slate-500 font-semibold uppercase">Dagen</p>
-                        <p id="stat-days" class="text-lg font-extrabold text-slate-900 mt-0.5">0</p>
+                    <div class="bg-[var(--color-60-surface)] p-3 rounded-2xl border border-[var(--color-30-red)]/20 shadow-sm text-center">
+                        <p class="text-[10px] text-[var(--color-10-dark-red)]/70 font-semibold uppercase">Dagen</p>
+                        <p id="stat-days" class="text-lg font-extrabold text-[var(--color-10-dark-red)] mt-0.5">0</p>
                     </div>
-                    <div class="bg-white p-3 rounded-2xl border border-slate-200 shadow-sm text-center">
-                        <p class="text-[10px] text-slate-500 font-semibold uppercase">Leertijd</p>
-                        <p id="stat-hours" class="text-lg font-extrabold text-blue-600 mt-0.5">0 u</p>
+                    <div class="bg-[var(--color-60-surface)] p-3 rounded-2xl border border-[var(--color-30-red)]/20 shadow-sm text-center">
+                        <p class="text-[10px] text-[var(--color-10-dark-red)]/70 font-semibold uppercase">Leertijd</p>
+                        <p id="stat-hours" class="text-lg font-extrabold text-[var(--color-30-red)] mt-0.5">0 u</p>
                     </div>
-                    <div class="bg-white p-3 rounded-2xl border border-slate-200 shadow-sm text-center">
-                        <p class="text-[10px] text-slate-500 font-semibold uppercase">Klaar</p>
-                        <p id="stat-progress" class="text-lg font-extrabold text-emerald-600 mt-0.5">0%</p>
+                    <div class="bg-[var(--color-60-surface)] p-3 rounded-2xl border border-[var(--color-30-red)]/20 shadow-sm text-center">
+                        <p class="text-[10px] text-[var(--color-10-dark-red)]/70 font-semibold uppercase">Klaar</p>
+                        <p id="stat-progress" class="text-lg font-extrabold text-[var(--color-10-dark-red)] mt-0.5">0%</p>
                     </div>
                 </div>
 
                 <!-- Planning Container -->
-                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4">
-                    <div class="flex items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                <div class="bg-[var(--color-60-surface)] rounded-2xl shadow-sm border border-[var(--color-30-red)]/20 p-4">
+                    <div class="flex items-center justify-between gap-2 pb-3 border-b border-[var(--color-60-beige)]">
                         <div>
-                            <h2 class="text-base font-bold text-slate-900 flex items-center gap-1.5">
-                                <i data-lucide="list-todo" class="w-4 h-4 text-blue-600"></i>
+                            <h2 class="text-base font-bold text-[var(--color-10-dark-red)] flex items-center gap-1.5">
+                                <i data-lucide="list-todo" class="w-4 h-4 text-[var(--color-30-red)]"></i>
                                 <span>Leerplanning</span>
                             </h2>
                         </div>
-                        <button onclick="generateSchedule(true)" class="text-xs font-semibold bg-slate-100 active:bg-slate-200 text-slate-700 px-3 py-1.5 rounded-xl transition flex items-center gap-1">
+                        <button onclick="generateSchedule(true)" class="text-xs font-semibold bg-[var(--color-60-beige)] border border-[var(--color-30-red)]/25 active:bg-[var(--color-30-red)] active:text-white text-[var(--color-10-dark-red)] px-3 py-1.5 rounded-xl transition flex items-center gap-1">
                             <i data-lucide="refresh-cw" class="w-3 h-3"></i>
                             <span>Update</span>
                         </button>
                     </div>
 
                     <!-- Filter tabs -->
-                    <div class="grid grid-cols-3 gap-1.5 my-3 bg-slate-100 p-1 rounded-xl">
-                        <button onclick="setFilter('all')" id="filter-all" class="filter-btn active py-1.5 rounded-lg text-xs font-bold bg-blue-600 text-white transition">Alles</button>
-                        <button onclick="setFilter('todo')" id="filter-todo" class="filter-btn py-1.5 rounded-lg text-xs font-semibold text-slate-600 transition">Te doen</button>
-                        <button onclick="setFilter('done')" id="filter-done" class="filter-btn py-1.5 rounded-lg text-xs font-semibold text-slate-600 transition">Klaar</button>
+                    <div class="grid grid-cols-3 gap-1.5 my-3 bg-[var(--color-60-beige)] border border-[var(--color-30-red)]/20 p-1 rounded-xl">
+                        <button onclick="setFilter('all')" id="filter-all" class="filter-btn active py-1.5 rounded-lg text-xs font-bold bg-[var(--color-30-red)] text-white transition">Alles</button>
+                        <button onclick="setFilter('todo')" id="filter-todo" class="filter-btn py-1.5 rounded-lg text-xs font-semibold text-[var(--color-10-dark-red)]/75 transition">Te doen</button>
+                        <button onclick="setFilter('done')" id="filter-done" class="filter-btn py-1.5 rounded-lg text-xs font-semibold text-[var(--color-10-dark-red)]/75 transition">Klaar</button>
                     </div>
 
                     <!-- Lijst met geplande sessies -->
@@ -349,37 +330,35 @@
             <div id="page-vakken" class="page-section hidden space-y-4 fade-in">
                 
                 <!-- Kaart 1: Nieuw vak & stof toevoegen -->
-                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4">
+                <div class="bg-[var(--color-60-surface)] rounded-2xl shadow-sm border border-[var(--color-30-red)]/20 p-4">
                     <div class="flex items-center gap-2 mb-4">
-                        <div class="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-xs">1</div>
-                        <h2 class="text-base font-bold text-slate-900">Vak & Leerstof Toevoegen</h2>
+                        <div class="w-7 h-7 rounded-lg bg-[var(--color-30-red)] text-white flex items-center justify-center font-bold text-xs">1</div>
+                        <h2 class="text-base font-bold text-[var(--color-10-dark-red)]">Vak & Leerstof Toevoegen</h2>
                     </div>
 
                     <form id="subject-form" class="space-y-3.5">
                         <!-- Vaknaam -->
                         <div>
-                            <label for="subject-name" class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-1">Vaknaam *</label>
+                            <label for="subject-name" class="block text-[11px] font-bold text-[var(--color-10-dark-red)] uppercase tracking-wider mb-1">Vaknaam *</label>
                             <input type="text" id="subject-name" placeholder="bijv. Wiskunde B, Geschiedenis" required
-                                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-base focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                                class="w-full px-3.5 py-2.5 bg-[var(--color-60-beige)]/70 border border-[var(--color-30-red)]/25 rounded-xl text-base text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)] focus:bg-[var(--color-60-surface)] transition">
                         </div>
 
                         <!-- Kleur & Niveau -->
                         <div class="grid grid-cols-2 gap-2.5">
                             <div>
-                                <label for="subject-color" class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-1">Kleur</label>
-                                <select id="subject-color" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
-                                    <option value="blue">Blauw</option>
+                                <label for="subject-color" class="block text-[11px] font-bold text-[var(--color-10-dark-red)] uppercase tracking-wider mb-1">Tint</label>
+                                <select id="subject-color" class="w-full px-3 py-2.5 bg-[var(--color-60-beige)]/70 border border-[var(--color-30-red)]/25 rounded-xl text-sm text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)] focus:bg-[var(--color-60-surface)] transition">
                                     <option value="red">Rood</option>
-                                    <option value="emerald">Groen</option>
-                                    <option value="rose">Roze</option>
-                                    <option value="amber">Oranje</option>
-                                    <option value="purple">Paars</option>
-                                    <option value="cyan">Lichtblauw</option>
+                                    <option value="darkred">Donkerrood</option>
+                                    <option value="beige">Warm Beige</option>
+                                    <option value="softred">Zacht Rood</option>
+                                    <option value="cream">Crème Wit</option>
                                 </select>
                             </div>
                             <div>
-                                <label for="difficulty" class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-1">Niveau</label>
-                                <select id="difficulty" class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                                <label for="difficulty" class="block text-[11px] font-bold text-[var(--color-10-dark-red)] uppercase tracking-wider mb-1">Niveau</label>
+                                <select id="difficulty" class="w-full px-3 py-2.5 bg-[var(--color-60-beige)]/70 border border-[var(--color-30-red)]/25 rounded-xl text-sm text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)] focus:bg-[var(--color-60-surface)] transition">
                                     <option value="1">Makkelijk</option>
                                     <option value="2" selected>Gemiddeld</option>
                                     <option value="3">Pittig</option>
@@ -390,28 +369,28 @@
                         <!-- Examendatum & Startdagen -->
                         <div class="grid grid-cols-2 gap-2.5">
                             <div>
-                                <label for="exam-date" class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-1">Examendatum *</label>
+                                <label for="exam-date" class="block text-[11px] font-bold text-[var(--color-10-dark-red)] uppercase tracking-wider mb-1">Examendatum *</label>
                                 <input type="date" id="exam-date" required
-                                    class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                                    class="w-full px-3 py-2.5 bg-[var(--color-60-beige)]/70 border border-[var(--color-30-red)]/25 rounded-xl text-sm text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)] focus:bg-[var(--color-60-surface)] transition">
                             </div>
                             <div>
-                                <label for="days-in-advance" class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-1">Dagen vooraf *</label>
+                                <label for="days-in-advance" class="block text-[11px] font-bold text-[var(--color-10-dark-red)] uppercase tracking-wider mb-1">Dagen vooraf *</label>
                                 <input type="number" id="days-in-advance" min="1" max="60" value="7" required
-                                    class="w-full px-3 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-base focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition">
+                                    class="w-full px-3 py-2.5 bg-[var(--color-60-beige)]/70 border border-[var(--color-30-red)]/25 rounded-xl text-base text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)] focus:bg-[var(--color-60-surface)] transition">
                             </div>
                         </div>
 
                         <!-- Leerstof / Onderwerpen toevoegen -->
                         <div>
-                            <label for="topics-input" class="block text-[11px] font-bold text-slate-600 uppercase tracking-wider mb-1">
+                            <label for="topics-input" class="block text-[11px] font-bold text-[var(--color-10-dark-red)] uppercase tracking-wider mb-1">
                                 Leerstof (Paragrafen) *
                             </label>
-                            <p class="text-[11px] text-slate-500 mb-1.5">Typ je paragrafen onder elkaar of met een komma.</p>
+                            <p class="text-[11px] text-[var(--color-10-dark-red)]/70 mb-1.5">Typ je paragrafen onder elkaar of met een komma.</p>
                             <textarea id="topics-input" rows="3" required placeholder="Hoofdstuk 1: Differentiëren&#10;§1.1 Afgeleide functies&#10;§1.2 Kettingregel"
-                                class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-base focus:outline-none focus:ring-2 focus:ring-blue-500 focus:bg-white transition"></textarea>
+                                class="w-full px-3.5 py-2.5 bg-[var(--color-60-beige)]/70 border border-[var(--color-30-red)]/25 rounded-xl text-base text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)] focus:bg-[var(--color-60-surface)] transition"></textarea>
                         </div>
 
-                        <button type="submit" class="w-full bg-blue-600 active:bg-blue-700 text-white font-bold py-3.5 px-4 rounded-2xl shadow-sm transition flex items-center justify-center gap-2 text-sm">
+                        <button type="submit" class="w-full bg-[var(--color-30-red)] active:bg-[var(--color-10-dark-red)] text-white font-bold py-3.5 px-4 rounded-2xl shadow-sm transition flex items-center justify-center gap-2 text-sm">
                             <i data-lucide="plus-circle" class="w-5 h-5"></i>
                             <span>Toevoegen & Plannen</span>
                         </button>
@@ -419,23 +398,23 @@
                 </div>
 
                 <!-- Kaart 2: Voorkeuren & Lijst met toegevoegde vakken -->
-                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4">
+                <div class="bg-[var(--color-60-surface)] rounded-2xl shadow-sm border border-[var(--color-30-red)]/20 p-4">
                     <div class="flex items-center justify-between mb-3">
                         <div class="flex items-center gap-2">
-                            <div class="w-7 h-7 rounded-lg bg-blue-100 text-blue-600 flex items-center justify-center font-bold text-xs">2</div>
-                            <h2 class="text-base font-bold text-slate-900">Jouw Vakken</h2>
+                            <div class="w-7 h-7 rounded-lg bg-[var(--color-30-red)] text-white flex items-center justify-center font-bold text-xs">2</div>
+                            <h2 class="text-base font-bold text-[var(--color-10-dark-red)]">Jouw Vakken</h2>
                         </div>
-                        <span id="subject-count" class="text-[11px] font-bold bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full">0 vakken</span>
+                        <span id="subject-count" class="text-[11px] font-bold bg-[var(--color-60-beige)] border border-[var(--color-30-red)]/25 text-[var(--color-10-dark-red)] px-2.5 py-1 rounded-full">0 vakken</span>
                     </div>
 
                     <!-- Max studietijd per dag instelling -->
-                    <div class="mb-4 p-3 bg-slate-50 rounded-xl border border-slate-200/80">
+                    <div class="mb-4 p-3 bg-[var(--color-60-beige)]/70 rounded-xl border border-[var(--color-30-red)]/20">
                         <div class="flex justify-between items-center mb-1.5">
-                            <label for="max-hours" class="text-xs font-semibold text-slate-700">Max. leertijd per dag:</label>
-                            <span id="max-hours-display" class="text-xs font-extrabold text-blue-600">3.0 uur</span>
+                            <label for="max-hours" class="text-xs font-semibold text-[var(--color-10-dark-red)]">Max. leertijd per dag:</label>
+                            <span id="max-hours-display" class="text-xs font-extrabold text-[var(--color-30-red)]">3.0 uur</span>
                         </div>
                         <input type="range" id="max-hours" min="1" max="8" step="0.5" value="3" 
-                            class="w-full accent-blue-600 cursor-pointer" onchange="generateSchedule()">
+                            class="w-full accent-[var(--color-30-red)] cursor-pointer" onchange="generateSchedule()">
                     </div>
 
                     <!-- Lijst van vakken -->
@@ -447,17 +426,17 @@
 
         </main>
 
-        <!-- iPhone 16 Vaste Onderste Tab Bar -->
-        <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[393px] bg-white/95 backdrop-blur-md border-t border-slate-200 px-2 pt-2 pb-5 z-30 grid grid-cols-3 gap-1">
-            <button id="tab-home" onclick="switchPage('home')" class="flex flex-col items-center justify-center py-1 rounded-xl text-blue-600 font-bold transition">
+        <!-- iPhone 16 Vaste Onderste Tab Bar (60% Wit/Beige met 30% Rood) -->
+        <nav class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[393px] bg-[var(--color-60-bg)]/95 backdrop-blur-md border-t border-[var(--color-30-red)]/20 px-2 pt-2 pb-5 z-30 grid grid-cols-3 gap-1">
+            <button id="tab-home" onclick="switchPage('home')" class="flex flex-col items-center justify-center py-1 rounded-xl text-[var(--color-30-red)] font-bold transition">
                 <i data-lucide="home" class="w-5 h-5 mb-0.5"></i>
                 <span class="text-[10px]">Home</span>
             </button>
-            <button id="tab-planning" onclick="switchPage('planning')" class="flex flex-col items-center justify-center py-1 rounded-xl text-slate-400 font-medium transition">
+            <button id="tab-planning" onclick="switchPage('planning')" class="flex flex-col items-center justify-center py-1 rounded-xl text-[var(--color-10-dark-red)]/55 font-medium transition">
                 <i data-lucide="calendar-days" class="w-5 h-5 mb-0.5"></i>
                 <span class="text-[10px]">Planning</span>
             </button>
-            <button id="tab-vakken" onclick="switchPage('vakken')" class="flex flex-col items-center justify-center py-1 rounded-xl text-slate-400 font-medium transition">
+            <button id="tab-vakken" onclick="switchPage('vakken')" class="flex flex-col items-center justify-center py-1 rounded-xl text-[var(--color-10-dark-red)]/55 font-medium transition">
                 <i data-lucide="book-open" class="w-5 h-5 mb-0.5"></i>
                 <span class="text-[10px]">Vakken</span>
             </button>
@@ -476,16 +455,15 @@
         let completedTasks = new Set(); // Houdt ID's bij van afgevinkte taken
         let currentFilter = 'all';
 
-        // Kleurconfiguraties voor Tailwind classes (Aangepast aan nieuw thema)
+        // 60-30-10 Kleurconfiguraties: Uitsluitend Wit/Beige (#faf7f2 / #f3ece1), Rood (#bf4342) en Donkerder Rood (#8c1c13)
         const colorStyles = {
-            blue: { bg: 'bg-blue-50', border: 'border-blue-200', text: 'text-blue-700', badge: 'bg-blue-100 text-blue-800', dot: 'bg-blue-500' },
-            red: { bg: 'bg-red-50', border: 'border-red-200', text: 'text-red-700', badge: 'bg-red-100 text-red-800', dot: 'bg-red-500' },
-            emerald: { bg: 'bg-emerald-50', border: 'border-emerald-200', text: 'text-emerald-700', badge: 'bg-emerald-100 text-emerald-800', dot: 'bg-emerald-500' },
-            rose: { bg: 'bg-rose-50', border: 'border-rose-200', text: 'text-rose-700', badge: 'bg-rose-100 text-rose-800', dot: 'bg-rose-500' },
-            amber: { bg: 'bg-amber-50', border: 'border-amber-200', text: 'text-amber-700', badge: 'bg-amber-100 text-amber-800', dot: 'bg-amber-500' },
-            purple: { bg: 'bg-purple-50', border: 'border-purple-200', text: 'text-purple-700', badge: 'bg-purple-100 text-purple-800', dot: 'bg-purple-500' },
-            cyan: { bg: 'bg-cyan-50', border: 'border-cyan-200', text: 'text-cyan-700', badge: 'bg-cyan-100 text-cyan-800', dot: 'bg-cyan-500' }
+            red: { bg: 'bg-[#faf7f2]', border: 'border-[#bf4342]/35', text: 'text-[#bf4342]', badge: 'bg-[#bf4342]/15 text-[#8c1c13]', dot: 'bg-[#bf4342]' },
+            darkred: { bg: 'bg-[#f3ece1]', border: 'border-[#8c1c13]/35', text: 'text-[#8c1c13]', badge: 'bg-[#8c1c13]/15 text-[#8c1c13]', dot: 'bg-[#8c1c13]' },
+            beige: { bg: 'bg-[#f3ece1]', border: 'border-[#bf4342]/25', text: 'text-[#8c1c13]', badge: 'bg-white text-[#8c1c13] border border-[#bf4342]/30', dot: 'bg-[#bf4342]' },
+            softred: { bg: 'bg-[#bf4342]/10', border: 'border-[#bf4342]/30', text: 'text-[#8c1c13]', badge: 'bg-[#bf4342] text-white', dot: 'bg-[#bf4342]' },
+            cream: { bg: 'bg-white', border: 'border-[#8c1c13]/25', text: 'text-[#8c1c13]', badge: 'bg-[#f3ece1] text-[#8c1c13]', dot: 'bg-[#8c1c13]' }
         };
+        const defaultColorStyle = colorStyles.red;
 
         // Leermethodes
         const studyMethods = {
@@ -510,6 +488,7 @@
                 icon: "sparkles"
             }
         };
+
         // Paginatie logica (iPhone 16 Bottom Tab Bar)
         function switchPage(pageId) {
             document.querySelectorAll('.page-section').forEach(el => el.classList.add('hidden'));
@@ -520,9 +499,9 @@
                 const btn = document.getElementById('tab-' + tab);
                 if (btn) {
                     if (tab === pageId) {
-                        btn.className = "flex flex-col items-center justify-center py-1 rounded-xl text-blue-600 font-bold transition";
+                        btn.className = "flex flex-col items-center justify-center py-1 rounded-xl text-[var(--color-30-red)] font-bold transition";
                     } else {
-                        btn.className = "flex flex-col items-center justify-center py-1 rounded-xl text-slate-400 font-medium transition";
+                        btn.className = "flex flex-col items-center justify-center py-1 rounded-xl text-[var(--color-10-dark-red)]/55 font-medium transition";
                     }
                 }
             });
@@ -587,7 +566,6 @@
             const savedUserStr = localStorage.getItem('studyflow_user');
             if (savedUserStr) {
                 const userData = JSON.parse(savedUserStr);
-                // Vul de opgeslagen gegevens (naam, e-mail/06, meldingen) ook direct in de invoervelden in
                 document.getElementById('login-name').value = userData.name || '';
                 document.getElementById('login-contact').value = userData.contact || '';
                 document.getElementById('login-notifications').checked = userData.notifications !== false;
@@ -646,7 +624,6 @@
                 }
             }
 
-            // Als er vandaag niets openstaat, kijk of er binnenkort een leerdag is
             const futureDay = schedule.find(d => d.date > todayStr && d.tasks.length > 0);
             if (futureDay) {
                 const formattedNextDate = formatDateNL(futureDay.date, true);
@@ -685,9 +662,9 @@
             const toast = document.createElement('div');
             
             const bgColors = {
-                success: 'bg-emerald-600 text-white',
-                error: 'bg-red-600 text-white',
-                info: 'bg-slate-800 text-white'
+                success: 'bg-[var(--color-30-red)] text-white border border-[var(--color-10-dark-red)]/30',
+                error: 'bg-[var(--color-10-dark-red)] text-white border border-white/20',
+                info: 'bg-[var(--color-10-dark-red)] text-white border border-white/20'
             };
 
             toast.className = `${bgColors[type]} px-4 py-3 rounded-xl shadow-lg text-sm font-medium flex items-center justify-between gap-3 pointer-events-auto fade-in`;
@@ -736,8 +713,6 @@
                 return;
             }
 
-            // Filter losse hoofdstuk-kopjes weg als er ook specifieke paragrafen zijn ingevoerd,
-            // zodat je alleen de concrete paragrafen op je planning ziet en niet een heel hoofdstuk op 1 dag.
             const isChapterHeader = (item) => /^(hoofdstuk|hfdst|h)\s*\d+([:.\-\s]|$)/i.test(item);
             const hasParagraphs = topics.some(t => !isChapterHeader(t));
             const filteredTopics = hasParagraphs ? topics.filter(t => !isChapterHeader(t)) : topics;
@@ -776,9 +751,9 @@
 
             if (subjects.length === 0) {
                 list.innerHTML = `
-                    <div class="text-center py-6 px-4 border-2 border-dashed border-slate-200 rounded-xl">
-                        <p class="text-sm text-slate-500 font-medium">Nog geen vakken toegevoegd</p>
-                        <p class="text-xs text-slate-400 mt-1">Vul hierboven je vak en leerstof in om te starten.</p>
+                    <div class="text-center py-6 px-4 border-2 border-dashed border-[var(--blood-red)]/20 rounded-xl bg-[var(--almond-cream)]/35">
+                        <p class="text-sm text-[var(--blood-red)]/80 font-medium">Nog geen vakken toegevoegd</p>
+                        <p class="text-xs text-[var(--blood-red)]/60 mt-1">Vul hierboven je vak en leerstof in om te starten.</p>
                     </div>
                 `;
                 return;
@@ -787,7 +762,7 @@
             const sortedSubjects = [...subjects].sort((a, b) => new Date(a.examDate) - new Date(b.examDate));
 
             list.innerHTML = sortedSubjects.map(subj => {
-                const style = colorStyles[subj.color] || colorStyles.blue;
+                const style = colorStyles[subj.color] || defaultColorStyle;
                 const formattedDate = formatDateNL(subj.examDate);
                 const diffLabels = { 1: 'Makkelijk', 2: 'Gemiddeld', 3: 'Pittig' };
 
@@ -797,11 +772,11 @@
                             <div>
                                 <div class="flex items-center gap-2">
                                     <span class="w-2.5 h-2.5 rounded-full ${style.dot}"></span>
-                                    <h3 class="font-bold text-sm text-slate-900">${escapeHTML(subj.name)}</h3>
+                                    <h3 class="font-bold text-sm text-[var(--color-10-dark-red)]">${escapeHTML(subj.name)}</h3>
                                 </div>
-                                <div class="flex flex-wrap items-center gap-2 mt-1.5 text-xs text-slate-600">
+                                <div class="flex flex-wrap items-center gap-2 mt-1.5 text-xs text-[var(--color-10-dark-red)]/75">
                                     <span class="flex items-center gap-1 font-medium">
-                                        <i data-lucide="calendar" class="w-3.5 h-3.5"></i> ${formattedDate}
+                                        <i data-lucide="calendar" class="w-3.5 h-3.5 text-[var(--color-30-red)]"></i> ${formattedDate}
                                     </span>
                                     <span>•</span>
                                     <span>Start: ${subj.daysInAdvance}d vooraf</span>
@@ -809,12 +784,12 @@
                                     <span>${diffLabels[subj.difficulty]}</span>
                                 </div>
                             </div>
-                            <button onclick="removeSubject('${subj.id}')" class="text-slate-400 hover:text-rose-600 p-1 rounded-lg transition" title="Vak verwijderen">
+                            <button onclick="removeSubject('${subj.id}')" class="text-[var(--color-10-dark-red)]/50 hover:text-[var(--color-10-dark-red)] p-1 rounded-lg transition" title="Vak verwijderen">
                                 <i data-lucide="x" class="w-4 h-4"></i>
                             </button>
                         </div>
-                        <div class="mt-2.5 pt-2 border-t border-black/5 flex flex-wrap gap-1.5">
-                            ${subj.topics.map(t => `<span class="text-[11px] bg-white/80 text-slate-700 px-2 py-0.5 rounded-md border border-black/5">${escapeHTML(t)}</span>`).join('')}
+                        <div class="mt-2.5 pt-2 border-t border-[var(--color-30-red)]/15 flex flex-wrap gap-1.5">
+                            ${subj.topics.map(t => `<span class="text-[11px] bg-[var(--color-60-surface)] text-[var(--color-10-dark-red)] px-2 py-0.5 rounded-md border border-[var(--color-30-red)]/20">${escapeHTML(t)}</span>`).join('')}
                         </div>
                     </div>
                 `;
@@ -834,28 +809,23 @@
 
             const today = new Date();
             today.setHours(0, 0, 0, 0);
-            const maxMinutesPerDay = parseFloat(document.getElementById('max-hours').value) * 60;
             let allTasks = [];
 
             subjects.forEach(subj => {
                 const examDate = new Date(subj.examDate);
                 examDate.setHours(0, 0, 0, 0);
 
-                // Bereken de startdatum gebaseerd op 'daysInAdvance'
                 const startDate = new Date(examDate);
                 startDate.setDate(startDate.getDate() - (subj.daysInAdvance || 7));
                 
-                // Zorg ervoor dat de startdatum niet in het verleden ligt
                 if (startDate < today) {
                     startDate.setTime(today.getTime());
                 }
 
-                // Aantal beschikbare dagen vanaf de startdatum tot het examen
                 const diffTime = examDate - startDate;
                 const availableDays = Math.max(1, Math.ceil(diffTime / (1000 * 60 * 60 * 24)));
                 const baseDuration = subj.difficulty === 1 ? 35 : (subj.difficulty === 2 ? 50 : 70);
 
-                // De laatste dag vóór het examen is altijd de eindherhaling
                 const reviewDate = new Date(examDate);
                 reviewDate.setDate(reviewDate.getDate() - 1);
                 const reviewDateStr = reviewDate >= today ? formatDateISO(reviewDate) : formatDateISO(today);
@@ -873,13 +843,11 @@
                     forcedDate: reviewDateStr
                 });
 
-                // Aantal overige dagen vóór de eindherhaling die we actief gaan vullen
                 const studyDaysCount = Math.max(0, availableDays - 1);
 
                 if (studyDaysCount > 0) {
-                    // Bouw eerst een lijst met de basis-leertaken (leren + oefenen van alle onderwerpen)
                     const sessionPool = [];
-                    subj.topics.forEach((topic, idx) => {
+                    subj.topics.forEach((topic) => {
                         sessionPool.push({
                             topic: topic,
                             duration: baseDuration,
@@ -894,11 +862,9 @@
                         });
                     });
 
-                    // Zorg dat ELKE dag van de opgegeven periode minstens 1 leersessie krijgt
                     const totalSessions = Math.max(studyDaysCount, sessionPool.length);
 
                     for (let i = 0; i < totalSessions; i++) {
-                        // Wijs elke sessie toe aan een specifieke dag (0 t/m studyDaysCount - 1)
                         const dayOffset = i < studyDaysCount 
                             ? i 
                             : Math.floor(((i - studyDaysCount) / Math.max(1, totalSessions - studyDaysCount)) * studyDaysCount);
@@ -910,7 +876,6 @@
                         if (i < sessionPool.length) {
                             sessionTemplate = sessionPool[i];
                         } else {
-                            // Extra Spaced Repetition / herhaalsessies als je meer dagen kiest dan er losse hoofdstukken zijn
                             const topicName = subj.topics[i % subj.topics.length];
                             const extraMethods = [studyMethods.recall, studyMethods.practice];
                             sessionTemplate = {
@@ -985,12 +950,12 @@
         function setFilter(filterType) {
             currentFilter = filterType;
             document.querySelectorAll('.filter-btn').forEach(btn => {
-                btn.classList.remove('bg-blue-600', 'text-white', 'font-bold');
-                btn.classList.add('text-slate-600', 'font-semibold');
+                btn.classList.remove('bg-[var(--color-30-red)]', 'text-white', 'font-bold');
+                btn.classList.add('text-[var(--color-10-dark-red)]/75', 'font-semibold');
             });
             const activeBtn = document.getElementById(`filter-${filterType}`);
-            activeBtn.classList.remove('text-slate-600', 'font-semibold');
-            activeBtn.classList.add('bg-blue-600', 'text-white', 'font-bold');
+            activeBtn.classList.remove('text-[var(--color-10-dark-red)]/75', 'font-semibold');
+            activeBtn.classList.add('bg-[var(--color-30-red)]', 'text-white', 'font-bold');
             renderSchedule();
         }
 
@@ -1000,14 +965,14 @@
             if (schedule.length === 0) {
                 container.innerHTML = `
                     <div class="text-center py-8 px-3">
-                        <div class="w-14 h-14 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-3">
+                        <div class="w-14 h-14 bg-[var(--color-30-red)]/15 text-[var(--color-30-red)] rounded-2xl flex items-center justify-center mx-auto mb-3">
                             <i data-lucide="calendar-plus" class="w-7 h-7"></i>
                         </div>
-                        <h3 class="text-sm font-bold text-slate-900">Nog geen planning</h3>
-                        <p class="text-xs text-slate-500 mt-1 mb-4">
+                        <h3 class="text-sm font-bold text-[var(--color-10-dark-red)]">Nog geen planning</h3>
+                        <p class="text-xs text-[var(--color-10-dark-red)]/70 mt-1 mb-4">
                             Voeg eerst een vak en je paragrafen toe.
                         </p>
-                        <button onclick="switchPage('vakken')" class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-blue-600 active:bg-blue-700 px-4 py-2.5 rounded-xl transition shadow-sm">
+                        <button onclick="switchPage('vakken')" class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-[var(--color-30-red)] active:bg-[var(--color-10-dark-red)] px-4 py-2.5 rounded-xl transition shadow-sm">
                             <i data-lucide="plus" class="w-4 h-4"></i>
                             <span>Vak Toevoegen</span>
                         </button>
@@ -1021,7 +986,6 @@
             const tomorrow = new Date(); tomorrow.setDate(tomorrow.getDate() + 1);
             const tomorrowStr = formatDateISO(tomorrow);
             
-            // Enkelkoloms mobiele lijst voor iPhone 16
             let html = '<div class="space-y-4">';
 
             schedule.forEach(day => {
@@ -1034,93 +998,108 @@
 
                 if (visibleTasks.length === 0 && day.exams.length === 0) return;
 
-                // Datum opmaken voor kalender-look
-                const dateObj = new Date(day.date);
+                const allDayTasksDone = day.tasks.length > 0 && day.tasks.every(t => completedTasks.has(t.id));
+                const doneTasksCount = day.tasks.filter(t => completedTasks.has(t.id)).length;
+
+                const dateObj = new Date(day.date + 'T00:00:00');
                 const dayName = dateObj.toLocaleDateString('nl-NL', { weekday: 'short' });
                 const dayNum = dateObj.getDate();
                 const monthName = dateObj.toLocaleDateString('nl-NL', { month: 'short' });
                 
-                let highlightClass = "bg-slate-50 border-b border-slate-200";
+                let cardBorderClass = allDayTasksDone ? "border-[var(--color-10-dark-red)] ring-2 ring-[var(--color-10-dark-red)]/20" : "border-[var(--color-30-red)]/25";
+                let highlightClass = allDayTasksDone ? "bg-[var(--color-30-red)]/15 border-b border-[var(--color-30-red)]/30" : "bg-[var(--color-60-beige)] border-b border-[var(--color-30-red)]/20";
                 let tagHtml = "";
                 
-                if (day.date === todayStr) {
-                    highlightClass = "bg-blue-50 border-b border-blue-200";
-                    tagHtml = '<span class="text-[10px] font-bold uppercase tracking-wider bg-blue-600 text-white px-2 py-0.5 rounded-full absolute -top-2.5 right-4 shadow-sm z-10">Vandaag</span>';
+                if (allDayTasksDone) {
+                    tagHtml = '<span class="text-[10px] font-extrabold uppercase tracking-wider bg-[var(--color-10-dark-red)] text-white px-2.5 py-0.5 rounded-full absolute -top-2.5 right-4 shadow-sm z-10 flex items-center gap-1"><i data-lucide="check-circle-2" class="w-3 h-3"></i> Dag afgerond!</span>';
+                } else if (day.date === todayStr) {
+                    highlightClass = "bg-[var(--color-30-red)]/10 border-b border-[var(--color-30-red)]/30";
+                    tagHtml = '<span class="text-[10px] font-bold uppercase tracking-wider bg-[var(--color-30-red)] text-white px-2 py-0.5 rounded-full absolute -top-2.5 right-4 shadow-sm z-10">Vandaag</span>';
                 } else if (day.date === tomorrowStr) {
-                    tagHtml = '<span class="text-[10px] font-bold uppercase tracking-wider bg-slate-200 text-slate-600 px-2 py-0.5 rounded-full absolute -top-2.5 right-4 shadow-sm z-10">Morgen</span>';
+                    tagHtml = '<span class="text-[10px] font-bold uppercase tracking-wider bg-[var(--color-10-dark-red)] text-white px-2 py-0.5 rounded-full absolute -top-2.5 right-4 shadow-sm z-10">Morgen</span>';
                 }
 
                 const totalHours = (day.totalMinutes / 60).toFixed(1).replace('.0', '');
 
                 html += `
-                    <div class="border border-slate-200 rounded-2xl overflow-visible bg-white fade-in shadow-sm flex flex-col relative mt-2">
+                    <div class="border ${cardBorderClass} rounded-2xl overflow-visible bg-[var(--color-60-surface)] fade-in shadow-sm flex flex-col relative mt-2 transition-all">
                         ${tagHtml}
                         
                         <!-- Dag Header -->
-                        <div class="${highlightClass} px-4 py-3 rounded-t-2xl flex items-center justify-between">
+                        <div class="${highlightClass} px-4 py-3 rounded-t-2xl flex items-center justify-between transition-colors">
                             <div class="flex items-center gap-3">
-                                <div class="text-center bg-white rounded-lg border border-slate-200/60 shadow-sm min-w-[3rem] py-1">
-                                    <span class="block text-[10px] uppercase font-bold text-slate-500 leading-none">${dayName}</span>
-                                    <span class="block text-lg font-black text-slate-900 leading-tight">${dayNum}</span>
+                                <div class="text-center rounded-lg border shadow-sm min-w-[3rem] py-1 ${allDayTasksDone ? 'bg-[var(--color-10-dark-red)] border-[var(--color-10-dark-red)] text-white' : 'bg-[var(--color-60-surface)] border-[var(--color-30-red)]/25'}">
+                                    <span class="block text-[10px] uppercase font-bold leading-none ${allDayTasksDone ? 'text-[var(--color-60-beige)]' : 'text-[var(--color-30-red)]'}">${dayName}</span>
+                                    <span class="block text-lg font-black leading-tight ${allDayTasksDone ? 'text-white' : 'text-[var(--color-10-dark-red)]'}">${dayNum}</span>
                                 </div>
-                                <span class="font-bold text-sm text-slate-700 capitalize">${monthName}</span>
+                                <div>
+                                    <span class="font-bold text-sm capitalize block text-[var(--color-10-dark-red)]">${monthName}</span>
+                                    ${day.tasks.length > 0 ? `
+                                        <span class="text-[10px] font-bold ${allDayTasksDone ? 'text-[var(--color-10-dark-red)]' : 'text-[var(--color-10-dark-red)]/70'}">
+                                            ${doneTasksCount}/${day.tasks.length} afgevinkt
+                                        </span>
+                                    ` : ''}
+                                </div>
                             </div>
                             <div class="text-right">
-                                <div class="text-xs font-medium text-slate-500 flex items-center gap-1 justify-end">
-                                    <i data-lucide="clock" class="w-3.5 h-3.5"></i> ${totalHours} u
+                                <div class="text-xs font-medium flex items-center gap-1 justify-end text-[var(--color-10-dark-red)]">
+                                    <i data-lucide="${allDayTasksDone ? 'check-circle' : 'clock'}" class="w-3.5 h-3.5 text-[var(--color-30-red)]"></i> ${totalHours} u
                                 </div>
-                                <div class="text-[10px] text-slate-400 mt-0.5">${day.totalMinutes} min totaal</div>
+                                <div class="text-[10px] text-[var(--color-10-dark-red)]/65 mt-0.5">${day.totalMinutes} min totaal</div>
                             </div>
                         </div>
 
                         <!-- Takenlijst -->
-                        <div class="p-3 flex-grow flex flex-col gap-2.5 bg-slate-50/30 rounded-b-2xl">
+                        <div class="p-3 flex-grow flex flex-col gap-2.5 ${allDayTasksDone ? 'bg-[var(--color-30-red)]/5' : 'bg-[var(--color-60-bg)]'} rounded-b-2xl">
                             ${day.exams.map(exam => `
-                                <div class="bg-amber-100/50 border border-amber-200 p-2.5 rounded-xl flex items-center gap-3 shadow-sm">
-                                    <div class="p-1.5 bg-amber-500 text-white rounded-lg shadow-sm"><i data-lucide="award" class="w-4 h-4"></i></div>
+                                <div class="bg-[var(--color-30-red)] text-white border border-[var(--color-10-dark-red)] p-2.5 rounded-xl flex items-center gap-3 shadow-sm">
+                                    <div class="p-1.5 bg-[var(--color-10-dark-red)] text-white rounded-lg shadow-sm"><i data-lucide="award" class="w-4 h-4"></i></div>
                                     <div>
-                                        <p class="text-[10px] font-bold uppercase tracking-wider text-amber-600">Examendag</p>
-                                        <p class="text-xs font-bold text-slate-900">${escapeHTML(exam.name)}</p>
+                                        <p class="text-[10px] font-bold uppercase tracking-wider text-[var(--color-60-beige)]">Examendag</p>
+                                        <p class="text-xs font-bold text-white">${escapeHTML(exam.name)}</p>
                                     </div>
                                 </div>
                             `).join('')}
 
                             ${visibleTasks.map(task => {
-                                const style = colorStyles[task.color] || colorStyles.blue;
+                                const style = colorStyles[task.color] || defaultColorStyle;
                                 const isDone = completedTasks.has(task.id);
 
                                 return `
                                     <div onclick="toggleTask('${task.id}')" 
-                                        class="cursor-pointer bg-white p-3 rounded-xl border ${isDone ? 'border-slate-200 bg-slate-50/50 opacity-60' : 'border-slate-200 shadow-sm hover:border-blue-300'} transition flex items-start gap-2.5 group relative overflow-hidden">
+                                        class="cursor-pointer p-3.5 rounded-xl border transition-all flex items-start gap-3 group relative overflow-hidden ${isDone ? 'border-[var(--color-10-dark-red)]/40 bg-[var(--color-60-beige)] shadow-none' : 'bg-[var(--color-60-surface)] border-[var(--color-30-red)]/25 shadow-sm hover:border-[var(--color-30-red)]'}">
                                         
                                         <!-- Kleur indicator lijn -->
-                                        <div class="absolute left-0 top-0 bottom-0 w-1 ${style.dot}"></div>
+                                        <div class="absolute left-0 top-0 bottom-0 w-1.5 ${isDone ? 'bg-[var(--color-10-dark-red)]' : style.dot}"></div>
 
                                         <div class="mt-0.5 flex-shrink-0 pl-1">
-                                            <div class="w-4 h-4 rounded-md border-2 flex items-center justify-center transition ${isDone ? 'bg-emerald-500 border-emerald-500 text-white' : 'border-slate-300 group-hover:border-blue-500'}">
-                                                ${isDone ? '<i data-lucide="check" class="w-3 h-3 stroke-[3]"></i>' : ''}
+                                            <div class="w-6 h-6 rounded-lg border-2 flex items-center justify-center transition-all ${isDone ? 'bg-[var(--color-10-dark-red)] border-[var(--color-10-dark-red)] text-white shadow-sm scale-105' : 'bg-[var(--color-60-surface)] border-[var(--color-30-red)]/40 group-hover:border-[var(--color-30-red)]'}">
+                                                ${isDone ? '<i data-lucide="check" class="w-4 h-4 stroke-[3]"></i>' : ''}
                                             </div>
                                         </div>
                                         <div class="flex-grow min-w-0">
                                             <div class="flex justify-between items-start gap-1 mb-1.5">
-                                                <span class="text-[10px] font-bold px-2 py-0.5 rounded-md ${style.badge} truncate">
-                                                    ${escapeHTML(task.subjectName)}
-                                                </span>
-                                                <span class="text-[10px] font-semibold text-slate-500 flex items-center gap-1 flex-shrink-0 bg-slate-100 px-1.5 py-0.5 rounded-md">
-                                                    <i data-lucide="timer" class="w-3 h-3"></i> ${task.duration}m
+                                                <div class="flex items-center gap-1.5 min-w-0">
+                                                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-md ${isDone ? 'bg-[var(--color-30-red)]/20 text-[var(--color-10-dark-red)]' : style.badge} truncate">
+                                                        ${escapeHTML(task.subjectName)}
+                                                    </span>
+                                                    ${isDone ? '<span class="text-[10px] font-extrabold uppercase tracking-wider bg-[var(--color-10-dark-red)] text-white px-2 py-0.5 rounded-md flex items-center gap-0.5 flex-shrink-0"><i data-lucide="check" class="w-2.5 h-2.5 stroke-[3]"></i> Geleerd</span>' : ''}
+                                                </div>
+                                                <span class="text-[10px] font-semibold flex items-center gap-1 flex-shrink-0 px-1.5 py-0.5 rounded-md border ${isDone ? 'bg-[var(--color-60-surface)] text-[var(--color-10-dark-red)] border-[var(--color-10-dark-red)]/25' : 'text-[var(--color-10-dark-red)] bg-[var(--color-60-beige)] border-[var(--color-30-red)]/20'}">
+                                                    <i data-lucide="timer" class="w-3 h-3 text-[var(--color-30-red)]"></i> ${task.duration}m
                                                 </span>
                                             </div>
-                                            <h4 class="font-bold text-xs text-slate-900 leading-tight mb-1.5 ${isDone ? 'line-through text-slate-500' : ''}">
+                                            <h4 class="font-bold text-xs leading-tight mb-1.5 ${isDone ? 'line-through decoration-[var(--color-10-dark-red)] decoration-2 text-[var(--color-10-dark-red)]/70' : 'text-[var(--color-10-dark-red)]'}">
                                                 ${escapeHTML(task.topic)}
                                             </h4>
                                             <div class="flex items-center justify-between gap-2 mt-2">
-                                                <div class="flex items-center gap-1.5 text-[10px] text-slate-500 font-medium min-w-0">
-                                                    <i data-lucide="${task.method.icon}" class="w-3.5 h-3.5 text-slate-400 flex-shrink-0"></i>
-                                                    <span class="truncate">${task.method.title}</span>
+                                                <div class="flex items-center gap-1.5 text-[10px] font-medium min-w-0 ${isDone ? 'text-[var(--color-10-dark-red)]/80' : 'text-[var(--color-10-dark-red)]/70'}">
+                                                    <i data-lucide="${isDone ? 'check-circle-2' : task.method.icon}" class="w-3.5 h-3.5 flex-shrink-0 text-[var(--color-30-red)]"></i>
+                                                    <span class="truncate">${isDone ? 'Afgevinkt & klaar' : task.method.title}</span>
                                                 </div>
                                                 ${!isDone ? `
                                                     <button type="button" onclick="event.stopPropagation(); openStudyTimer('${task.id}')" 
-                                                        class="text-[10px] font-bold bg-blue-50 hover:bg-blue-600 text-blue-600 hover:text-white px-2.5 py-1 rounded-lg transition flex items-center gap-1 flex-shrink-0 border border-blue-200/80">
+                                                        class="text-[10px] font-bold bg-[var(--color-30-red)] active:bg-[var(--color-10-dark-red)] text-white px-2.5 py-1 rounded-lg transition flex items-center gap-1 flex-shrink-0 shadow-sm">
                                                         <i data-lucide="play" class="w-3 h-3"></i>
                                                         <span>Timer</span>
                                                     </button>
@@ -1135,10 +1114,10 @@
                 `;
             });
 
-            html += '</div>'; // Sluit mobiele lijst af
+            html += '</div>';
 
             if (html === '<div class="space-y-4"></div>') {
-                html = `<div class="text-center py-6"><p class="text-xs text-slate-500">Geen taken gevonden voor dit filter.</p></div>`;
+                html = `<div class="text-center py-6"><p class="text-xs text-[var(--color-10-dark-red)]/70">Geen taken gevonden voor dit filter.</p></div>`;
             }
 
             container.innerHTML = html;
@@ -1162,14 +1141,12 @@
             document.getElementById('stat-hours').textContent = `${totalHours} u`;
             document.getElementById('stat-progress').textContent = `${progress}%`;
 
-            // Update Home Dashboard Stats
             if (document.getElementById('home-stat-subjects')) {
                 document.getElementById('home-stat-subjects').textContent = subjects.length;
                 document.getElementById('home-stat-done').textContent = `${doneCount} van de ${totalTasks}`;
                 
                 const nextExamContainer = document.getElementById('home-next-exam');
                 if (subjects.length > 0) {
-                    // Sorteer op datum en pak de eerste
                     const sorted = [...subjects].sort((a, b) => new Date(a.examDate) - new Date(b.examDate));
                     const next = sorted[0];
                     
@@ -1179,26 +1156,26 @@
                     examDate.setHours(0, 0, 0, 0);
                     
                     const daysLeft = Math.max(0, Math.ceil((examDate - today) / (1000 * 60 * 60 * 24)));
-                    const style = colorStyles[next.color] || colorStyles.blue;
+                    const style = colorStyles[next.color] || defaultColorStyle;
                     
                     nextExamContainer.innerHTML = `
-                        <div class="w-full p-5 rounded-xl border ${style.border} ${style.bg} flex items-center justify-between shadow-sm">
+                        <div class="w-full p-4 rounded-xl border ${style.border} ${style.bg} flex items-center justify-between shadow-sm">
                             <div class="text-left">
-                                <h4 class="font-bold text-base text-slate-900">${escapeHTML(next.name)}</h4>
-                                <p class="text-xs font-medium text-slate-600 mt-1 flex items-center gap-1">
-                                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i> ${formatDateNL(next.examDate)}
+                                <h4 class="font-bold text-sm text-[var(--color-10-dark-red)]">${escapeHTML(next.name)}</h4>
+                                <p class="text-xs font-medium text-[var(--color-10-dark-red)]/75 mt-1 flex items-center gap-1">
+                                    <i data-lucide="calendar" class="w-3.5 h-3.5 text-[var(--color-30-red)]"></i> ${formatDateNL(next.examDate)}
                                 </p>
                             </div>
-                            <div class="text-right bg-white/60 px-4 py-2 rounded-lg border ${style.border}">
-                                <span class="block text-2xl font-black ${style.text}">${daysLeft}</span>
-                                <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">${daysLeft === 1 ? 'Dag' : 'Dagen'}</span>
+                            <div class="text-right bg-[var(--color-60-surface)] px-3.5 py-2 rounded-lg border ${style.border}">
+                                <span class="block text-xl font-black text-[var(--color-30-red)]">${daysLeft}</span>
+                                <span class="text-[10px] font-bold uppercase tracking-wider text-[var(--color-10-dark-red)]/70">${daysLeft === 1 ? 'Dag' : 'Dagen'}</span>
                             </div>
                         </div>
                     `;
                 } else {
                     nextExamContainer.innerHTML = `
-                        <div class="p-4 bg-slate-50 rounded-xl border border-slate-100 w-full text-center">
-                            <p class="text-sm text-slate-500">Nog geen examens gepland.</p>
+                        <div class="p-3.5 bg-[var(--color-60-beige)] rounded-xl border border-[var(--color-30-red)]/15 w-full text-center">
+                            <p class="text-xs text-[var(--color-10-dark-red)]/75">Nog geen examens gepland.</p>
                         </div>
                     `;
                 }
@@ -1241,7 +1218,6 @@
         let activeTimerTaskId = null;
 
         function openStudyTimer(taskId) {
-            // Zoek de betreffende taak in het schema
             let foundTask = null;
             for (const day of schedule) {
                 const match = day.tasks.find(t => t.id === taskId);
@@ -1252,7 +1228,6 @@
             }
             if (!foundTask) return;
 
-            // Stop eventueel lopende timer
             clearInterval(timerInterval);
             timerIsRunning = false;
             activeTimerTaskId = taskId;
@@ -1278,12 +1253,10 @@
             }
 
             if (timerIsRunning) {
-                // Pauzeren
                 clearInterval(timerInterval);
                 timerIsRunning = false;
                 document.getElementById('timer-status-text').textContent = 'Timer gepauzeerd';
             } else {
-                // Starten
                 timerIsRunning = true;
                 document.getElementById('timer-status-text').textContent = 'Bezig met leren... Succes!';
                 timerInterval = setInterval(() => {
@@ -1336,10 +1309,10 @@
         function updateTimerButtonUI() {
             const btn = document.getElementById('timer-toggle-btn');
             if (timerIsRunning) {
-                btn.className = "col-span-2 bg-amber-500 hover:bg-amber-600 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-md";
-                btn.innerHTML = `<i data-lucide="pause" class="w-4 h-4"></i><span>Pauzeren</span>`;
+                btn.className = "col-span-2 bg-[var(--color-60-beige)] text-[var(--color-10-dark-red)] font-bold py-2.5 px-4 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-md";
+                btn.innerHTML = `<i data-lucide="pause" class="w-4 h-4 text-[var(--color-30-red)]"></i><span>Pauzeren</span>`;
             } else {
-                btn.className = "col-span-2 bg-blue-600 hover:bg-blue-500 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-md";
+                btn.className = "col-span-2 bg-[var(--color-30-red)] active:opacity-90 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-md";
                 btn.innerHTML = `<i data-lucide="play" class="w-4 h-4"></i><span>Start Timer</span>`;
             }
             lucide.createIcons();
