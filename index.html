@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Slimme Examenplanner — iPhone 16</title>
+    <title>Planit — Examenplanner (iPhone 16)</title>
     <!-- Tailwind CSS voor moderne styling -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter -->
@@ -72,10 +72,28 @@
 
                 <!-- Header van inlogscherm -->
                 <div class="flex flex-col items-center text-center mb-5">
-                    <div class="bg-[var(--color-30-red)] text-white p-3 rounded-2xl shadow-md mb-2.5">
-                        <i data-lucide="graduation-cap" class="w-7 h-7"></i>
+                    <div class="bg-gradient-to-br from-[var(--color-30-red)] to-[var(--color-10-dark-red)] text-white p-3.5 rounded-2xl shadow-lg mb-2.5 border border-white/15">
+                        <!-- Examenhoed met Saturnus-ring logo SVG -->
+                        <svg viewBox="0 0 32 32" fill="none" class="w-9 h-9">
+                            <!-- Achterste helft van de Saturnus-ring -->
+                            <path d="M 8 16.5 C 2 20.5 1.5 24 4.8 25.3" stroke="#f3ece1" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+                            <path d="M 24 15.5 C 30 11.5 30.5 8 27.2 6.7" stroke="#f3ece1" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+                            <!-- Examenhoed (onderkant / kapje) -->
+                            <path d="M 9.5 15.5 L 9.5 20.2 C 9.5 22.3 22.5 22.3 22.5 20.2 L 22.5 15.5" fill="#f3ece1"/>
+                            <!-- Examenhoed (bovenste vierkant / mortarboard) -->
+                            <polygon points="16,7.5 26.5,12.8 16,18 5.5,12.8" fill="#faf7f2"/>
+                            <!-- Kwastje aan de rechterkant -->
+                            <path d="M 16 12.8 L 23.5 15.2 L 23.5 20" stroke="#8c1c13" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="23.5" cy="20.4" r="1.2" fill="#8c1c13"/>
+                            <!-- Voorste helft van de Saturnus-ring (loopt voorlangs) -->
+                            <path d="M 4.8 25.3 C 9.2 27 22.8 20.5 27.2 6.7" stroke="#f3ece1" stroke-width="2.3" stroke-linecap="round"/>
+                            <path d="M 6.2 24.6 C 10.8 25.6 21.8 19.9 25.8 7.7" stroke="#bf4342" stroke-width="0.9" stroke-linecap="round" opacity="0.65"/>
+                            <!-- Twinkelende sterretjes -->
+                            <path d="M 5.5 5.5 L 5.5 8.5 M 4 7 L 7 7" stroke="#faf7f2" stroke-width="1.3" stroke-linecap="round"/>
+                            <circle cx="27" cy="24" r="1.1" fill="#f3ece1"/>
+                        </svg>
                     </div>
-                    <h2 class="text-xl font-extrabold text-[var(--color-10-dark-red)]">Welkom bij StudyFlow</h2>
+                    <h2 class="text-xl font-extrabold text-[var(--color-10-dark-red)]">Welkom bij Planit</h2>
                     <p class="text-xs text-[var(--color-10-dark-red)]/75 mt-1">Stel je profiel in voor je iPhone examenplanner.</p>
                 </div>
 
@@ -130,10 +148,27 @@
         <!-- iPhone 16 Top App Bar (60% Wit/Beige met 30% Rood accent) -->
         <header class="bg-[var(--color-60-bg)]/95 backdrop-blur-md border-b border-[var(--color-30-red)]/20 sticky top-0 z-30 px-4 h-14 flex items-center justify-between">
             <div class="flex items-center gap-2.5">
-                <div class="bg-[var(--color-30-red)] text-white p-1.5 rounded-xl shadow-sm">
-                    <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                <div class="bg-gradient-to-br from-[var(--color-30-red)] to-[var(--color-10-dark-red)] text-white p-1.5 rounded-xl shadow-sm border border-white/15">
+                    <!-- Examenhoed met Saturnus-ring logo SVG -->
+                    <svg viewBox="0 0 32 32" fill="none" class="w-6 h-6">
+                        <!-- Achterste helft van de Saturnus-ring -->
+                        <path d="M 8 16.5 C 2 20.5 1.5 24 4.8 25.3" stroke="#f3ece1" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+                        <path d="M 24 15.5 C 30 11.5 30.5 8 27.2 6.7" stroke="#f3ece1" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+                        <!-- Examenhoed (onderkant / kapje) -->
+                        <path d="M 9.5 15.5 L 9.5 20.2 C 9.5 22.3 22.5 22.3 22.5 20.2 L 22.5 15.5" fill="#f3ece1"/>
+                        <!-- Examenhoed (bovenste vierkant / mortarboard) -->
+                        <polygon points="16,7.5 26.5,12.8 16,18 5.5,12.8" fill="#faf7f2"/>
+                        <!-- Kwastje -->
+                        <path d="M 16 12.8 L 23.5 15.2 L 23.5 20" stroke="#8c1c13" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+                        <circle cx="23.5" cy="20.4" r="1.2" fill="#8c1c13"/>
+                        <!-- Voorste helft van de Saturnus-ring -->
+                        <path d="M 4.8 25.3 C 9.2 27 22.8 20.5 27.2 6.7" stroke="#f3ece1" stroke-width="2.4" stroke-linecap="round"/>
+                        <!-- Twinkelende sterretjes -->
+                        <path d="M 5.5 5.5 L 5.5 8.5 M 4 7 L 7 7" stroke="#faf7f2" stroke-width="1.3" stroke-linecap="round"/>
+                        <circle cx="27" cy="24" r="1.1" fill="#f3ece1"/>
+                    </svg>
                 </div>
-                <h1 class="text-lg font-extrabold text-[var(--color-10-dark-red)] tracking-tight">StudyFlow</h1>
+                <h1 class="text-lg font-extrabold text-[var(--color-10-dark-red)] tracking-tight">Planit</h1>
             </div>
             <div class="flex items-center gap-1.5">
                 <button onclick="clearAllData()" class="p-2.5 text-[var(--color-10-dark-red)]/70 active:text-[var(--color-10-dark-red)] active:bg-[var(--color-60-beige)] rounded-xl transition" title="Alles wissen">
@@ -319,6 +354,27 @@
                         <button onclick="setFilter('done')" id="filter-done" class="filter-btn py-1.5 rounded-lg text-xs font-semibold text-[var(--color-10-dark-red)]/75 transition">Klaar</button>
                     </div>
 
+                    <!-- Slimme Achterstand / Herplan Banner -->
+                    <div id="catchup-banner" class="hidden mb-3 p-3.5 rounded-2xl bg-[var(--color-60-beige)] border border-[var(--color-30-red)]/35 space-y-2.5 fade-in">
+                        <div class="flex items-start gap-2.5">
+                            <div class="p-2 rounded-xl bg-[var(--color-30-red)] text-white flex-shrink-0 mt-0.5">
+                                <i data-lucide="sparkles" class="w-4 h-4"></i>
+                            </div>
+                            <div>
+                                <h4 id="catchup-title" class="text-xs font-extrabold text-[var(--color-10-dark-red)]">Planning automatisch bijgewerkt!</h4>
+                                <p id="catchup-desc" class="text-[11px] text-[var(--color-10-dark-red)]/80 mt-0.5 leading-relaxed">Onafgeronde taken van een eerdere dag zijn automatisch verplaatst naar je resterende leerdagen.</p>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <button type="button" onclick="setAutoRescheduleMode('spread')" id="mode-btn-spread" class="bg-[var(--color-30-red)] text-white font-bold text-[11px] py-2 px-2.5 rounded-xl shadow-xs transition">
+                                Verdeel over dagen
+                            </button>
+                            <button type="button" onclick="setAutoRescheduleMode('shift')" id="mode-btn-shift" class="bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/30 text-[var(--color-10-dark-red)] font-bold text-[11px] py-2 px-2.5 rounded-xl transition">
+                                Schuif alles op
+                            </button>
+                        </div>
+                    </div>
+
                     <!-- Lijst met geplande sessies -->
                     <div id="schedule-container" class="space-y-4 mt-3">
                         <!-- Wordt dynamisch gevuld door JavaScript -->
@@ -417,6 +473,53 @@
                             class="w-full accent-[var(--color-30-red)] cursor-pointer" onchange="generateSchedule()">
                     </div>
 
+                    <!-- Vrije dagen / Niet beschikbaar om te leren -->
+                    <div class="mb-4 p-3 bg-[var(--color-60-beige)]/70 rounded-xl border border-[var(--color-30-red)]/20 space-y-2.5">
+                        <div>
+                            <label for="blocked-date-input" class="block text-xs font-bold text-[var(--color-10-dark-red)] flex items-center gap-1.5">
+                                <i data-lucide="calendar-off" class="w-3.5 h-3.5 text-[var(--color-30-red)]"></i>
+                                <span>Dagen & tijden waarop je niet kunt leren</span>
+                            </label>
+                            <p class="text-[11px] text-[var(--color-10-dark-red)]/70 mt-0.5">Kies een datum en geef aan of je de hele dag niet kunt of alleen op bepaalde tijden.</p>
+                        </div>
+
+                        <!-- Datumkiezer -->
+                        <div class="space-y-2">
+                            <input type="date" id="blocked-date-input"
+                                class="w-full px-3 py-2 bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/25 rounded-xl text-sm text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)] transition">
+
+                            <!-- Toggle hele dag of specifiek tijdvak -->
+                            <label class="flex items-center justify-between bg-[var(--color-60-surface)] px-3 py-2 rounded-xl border border-[var(--color-30-red)]/20 cursor-pointer">
+                                <span class="text-xs font-semibold text-[var(--color-10-dark-red)]">Hele dag niet beschikbaar</span>
+                                <input type="checkbox" id="blocked-all-day" checked onchange="toggleBlockedTimeInputs()" class="w-4 h-4 accent-[var(--color-30-red)] rounded cursor-pointer">
+                            </label>
+
+                            <!-- Tijdvak invoer (van - tot) -->
+                            <div id="blocked-time-range" class="hidden grid grid-cols-2 gap-2">
+                                <div>
+                                    <label for="blocked-start-time" class="block text-[10px] font-bold text-[var(--color-10-dark-red)]/75 uppercase mb-0.5">Vanaf</label>
+                                    <input type="time" id="blocked-start-time" value="14:00"
+                                        class="w-full px-2.5 py-2 bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/25 rounded-xl text-sm font-bold text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)]">
+                                </div>
+                                <div>
+                                    <label for="blocked-end-time" class="block text-[10px] font-bold text-[var(--color-10-dark-red)]/75 uppercase mb-0.5">Tot</label>
+                                    <input type="time" id="blocked-end-time" value="18:00"
+                                        class="w-full px-2.5 py-2 bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/25 rounded-xl text-sm font-bold text-[var(--color-10-dark-red)] focus:outline-none focus:ring-2 focus:ring-[var(--color-30-red)]">
+                                </div>
+                            </div>
+
+                            <button type="button" onclick="addBlockedDate()"
+                                class="w-full bg-[var(--color-30-red)] active:bg-[var(--color-10-dark-red)] text-white font-bold px-3.5 py-2.5 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-sm">
+                                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                                <span>Moment toevoegen</span>
+                            </button>
+                        </div>
+
+                        <div id="blocked-dates-list" class="flex flex-wrap gap-1.5 pt-1">
+                            <!-- Wordt gevuld met geblokkeerde datums en tijden -->
+                        </div>
+                    </div>
+
                     <!-- Lijst van vakken -->
                     <div id="subjects-list" class="space-y-2.5">
                         <!-- Wordt dynamisch gevuld -->
@@ -453,528 +556,580 @@
         let subjects = [];
         let schedule = []; // Array van geplande dagen met taken
         let completedTasks = new Set(); // Houdt ID's bij van afgevinkte taken
+        let completedTaskDates = {}; // Houdt per taskId bij op welke datum hij is afgevinkt
+        let blockedSlots = []; // Array van { id, date, allDay, startTime, endTime }
         let currentFilter = 'all';
+        let autoRescheduleMode = 'spread'; // 'spread' (extra werk verdelen) of 'shift' (opschuiven)
+        let lastAutoAdjustedCount = 0; // Aantal taken dat automatisch is doorgeschoven
 
-        // 60-30-10 Kleurconfiguraties: Uitsluitend Wit/Beige (#faf7f2 / #f3ece1), Rood (#bf4342) en Donkerder Rood (#8c1c13)
+        // Gebruikersprofiel & Timer state
+        let userProfile = {
+            name: 'Student',
+            contact: '',
+            notifications: true,
+            reminderTime: '16:00'
+        };
+        let activeTimerTask = null;
+        let timerDurationSeconds = 45 * 60;
+        let timerRemainingSeconds = 45 * 60;
+        let timerInterval = null;
+        let isTimerRunning = false;
+
+        // Pastelkleuren per vak
         const colorStyles = {
-            red: { bg: 'bg-[#faf7f2]', border: 'border-[#bf4342]/35', text: 'text-[#bf4342]', badge: 'bg-[#bf4342]/15 text-[#8c1c13]', dot: 'bg-[#bf4342]' },
-            darkred: { bg: 'bg-[#f3ece1]', border: 'border-[#8c1c13]/35', text: 'text-[#8c1c13]', badge: 'bg-[#8c1c13]/15 text-[#8c1c13]', dot: 'bg-[#8c1c13]' },
-            beige: { bg: 'bg-[#f3ece1]', border: 'border-[#bf4342]/25', text: 'text-[#8c1c13]', badge: 'bg-white text-[#8c1c13] border border-[#bf4342]/30', dot: 'bg-[#bf4342]' },
-            softred: { bg: 'bg-[#bf4342]/10', border: 'border-[#bf4342]/30', text: 'text-[#8c1c13]', badge: 'bg-[#bf4342] text-white', dot: 'bg-[#bf4342]' },
-            cream: { bg: 'bg-white', border: 'border-[#8c1c13]/25', text: 'text-[#8c1c13]', badge: 'bg-[#f3ece1] text-[#8c1c13]', dot: 'bg-[#8c1c13]' }
+            red: { bg: 'bg-[#f8e2e1]', text: 'text-[#8c1c13]', border: 'border-[#bf4342]/35', dot: 'bg-[#bf4342]' },
+            darkred: { bg: 'bg-[#efe0de]', text: 'text-[#6e140d]', border: 'border-[#8c1c13]/35', dot: 'bg-[#8c1c13]' },
+            beige: { bg: 'bg-[#f5ede0]', text: 'text-[#8c1c13]', border: 'border-[#d4bfa3]', dot: 'bg-[#b89772]' },
+            softred: { bg: 'bg-[#fbeceb]', text: 'text-[#a62d2b]', border: 'border-[#e08b8a]', dot: 'bg-[#d96b6a]' },
+            cream: { bg: 'bg-[#faf5ec]', text: 'text-[#7a2821]', border: 'border-[#decab0]', dot: 'bg-[#c9a882]' }
         };
         const defaultColorStyle = colorStyles.red;
 
-        // Leermethodes
         const studyMethods = {
-            learn: {
-                title: "Actief Lezen & Samenvatten",
-                desc: "Lees de stof door, markeer kernbegrippen en maak een beknopte samenvatting in je eigen woorden.",
-                icon: "book-open"
-            },
-            recall: {
-                title: "Active Recall & Flashcards",
-                desc: "Sluit je boek en schrijf alles op wat je nog weet. Maak flashcards voor lastige begrippen.",
-                icon: "brain"
-            },
-            practice: {
-                title: "Oefenopgaven & Toepassen",
-                desc: "Maak oefenvragen of oude examenopgaven over dit onderwerp zonder spieken.",
-                icon: "pen-tool"
-            },
-            review: {
-                title: "Eindherhaling & Foutenanalyse",
-                desc: "Loop je samenvattingen en eerder gemaakte fouten nog één keer rustig door.",
-                icon: "sparkles"
-            }
+            learn: { label: 'Lezen & Samenvatten', icon: 'book-open' },
+            recall: { label: 'Active Recall', icon: 'brain' },
+            practice: { label: 'Oefenopgaven', icon: 'pen-tool' },
+            review: { label: 'Eindherhaling', icon: 'sparkles' }
         };
 
-        // Paginatie logica (iPhone 16 Bottom Tab Bar)
-        function switchPage(pageId) {
-            document.querySelectorAll('.page-section').forEach(el => el.classList.add('hidden'));
-            
-            const tabs = ['home', 'planning', 'vakken'];
-            
-            tabs.forEach(tab => {
-                const btn = document.getElementById('tab-' + tab);
-                if (btn) {
-                    if (tab === pageId) {
-                        btn.className = "flex flex-col items-center justify-center py-1 rounded-xl text-[var(--color-30-red)] font-bold transition";
-                    } else {
-                        btn.className = "flex flex-col items-center justify-center py-1 rounded-xl text-[var(--color-10-dark-red)]/55 font-medium transition";
-                    }
-                }
-            });
-            
-            document.getElementById('page-' + pageId).classList.remove('hidden');
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-            lucide.createIcons();
-        }
-
-        window.onload = function() {
-            const tomorrow = new Date();
-            tomorrow.setDate(tomorrow.getDate() + 7);
-            document.getElementById('exam-date').valueAsDate = tomorrow;
-            
-            const slider = document.getElementById('max-hours');
-            slider.addEventListener('input', (e) => {
-                document.getElementById('max-hours-display').textContent = parseFloat(e.target.value).toFixed(1) + ' uur';
-            });
-
-            // Naam inladen als deze is opgeslagen
-            const savedName = localStorage.getItem('studyflow_username');
-            if (savedName) {
-                document.getElementById('user-name').innerText = savedName;
-            }
-
-            // Controleer inlogstatus en gebruikersgegevens
-            checkLoginState();
-
-            // Toggle tijdveld op inlogscherm bij aan/uitzetten notificaties
-            document.getElementById('login-notifications').addEventListener('change', function(e) {
-                const timeBox = document.getElementById('reminder-time-box');
-                if (e.target.checked) {
-                    timeBox.classList.remove('opacity-50', 'pointer-events-none');
-                } else {
-                    timeBox.classList.add('opacity-50', 'pointer-events-none');
-                }
-            });
-
-            renderSubjects();
-            generateSchedule();
-        };
-
-        // Inlog- en Gebruikersgegevens Logica
-        document.getElementById('login-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const name = document.getElementById('login-name').value.trim();
-            const contact = document.getElementById('login-contact').value.trim();
-            const notifications = document.getElementById('login-notifications').checked;
-            const reminderTime = document.getElementById('reminder-time').value;
-
-            const userData = { name, contact, notifications, reminderTime };
-            localStorage.setItem('studyflow_user', JSON.stringify(userData));
-            localStorage.setItem('studyflow_username', name);
-
-            applyUserData(userData);
-            document.getElementById('login-screen').classList.add('hidden');
-            showToast(`Welkom ${name}! Je gegevens en meldingen zijn ingesteld.`, 'success');
-            checkStudyReminders();
+        // Inlogformulier & Profielbeheer
+        document.getElementById('login-notifications')?.addEventListener('change', (e) => {
+            const box = document.getElementById('reminder-time-box');
+            if (box) box.classList.toggle('hidden', !e.target.checked);
         });
 
-        function checkLoginState() {
-            const savedUserStr = localStorage.getItem('studyflow_user');
-            if (savedUserStr) {
-                const userData = JSON.parse(savedUserStr);
-                document.getElementById('login-name').value = userData.name || '';
-                document.getElementById('login-contact').value = userData.contact || '';
-                document.getElementById('login-notifications').checked = userData.notifications !== false;
-                document.getElementById('reminder-time').value = userData.reminderTime || '16:00';
+        document.getElementById('login-form')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const nameVal = document.getElementById('login-name')?.value.trim() || 'Student';
+            const contactVal = document.getElementById('login-contact')?.value.trim() || '';
+            const notifVal = document.getElementById('login-notifications')?.checked ?? true;
+            const timeVal = document.getElementById('reminder-time')?.value || '16:00';
 
-                applyUserData(userData);
-                document.getElementById('login-screen').classList.add('hidden');
-            } else {
-                document.getElementById('login-screen').classList.remove('hidden');
-            }
-        }
-
-        function applyUserData(userData) {
-            document.getElementById('user-name').innerText = userData.name || 'Student';
-        }
-
-        function logoutUser() {
-            const savedUserStr = localStorage.getItem('studyflow_user');
-            if (savedUserStr) {
-                const userData = JSON.parse(savedUserStr);
-                document.getElementById('login-name').value = userData.name || '';
-                document.getElementById('login-contact').value = userData.contact || '';
-                document.getElementById('login-notifications').checked = userData.notifications !== false;
-                document.getElementById('reminder-time').value = userData.reminderTime || '16:00';
-            }
-            document.getElementById('login-screen').classList.remove('hidden');
-        }
-
-        // Controleer en toon berichtjes voor wanneer je moet leren
-        function checkStudyReminders() {
-            const savedUserStr = localStorage.getItem('studyflow_user');
-            const banner = document.getElementById('study-reminder-banner');
-            if (!savedUserStr || !banner) return;
-
-            const userData = JSON.parse(savedUserStr);
-            if (!userData.notifications) {
-                banner.classList.add('hidden');
-                return;
-            }
-
-            const todayStr = formatDateISO(new Date());
-            const todayBucket = schedule.find(d => d.date === todayStr);
-
-            if (todayBucket && todayBucket.tasks.length > 0) {
-                const openTasks = todayBucket.tasks.filter(t => !completedTasks.has(t.id));
-                if (openTasks.length > 0) {
-                    const totalMins = openTasks.reduce((sum, t) => sum + t.duration, 0);
-                    const subjectNames = [...new Set(openTasks.map(t => t.subjectName))].join(', ');
-                    
-                    document.getElementById('reminder-banner-time').textContent = `Herinnering om ${userData.reminderTime || '16:00'} • Verzonden naar ${userData.contact}`;
-                    document.getElementById('reminder-banner-title').textContent = `Hoi ${userData.name}, het is tijd om te leren!`;
-                    document.getElementById('reminder-banner-text').textContent = `Je hebt vandaag ${openTasks.length} leertaak/taken (${totalMins} min) voor ${subjectNames}.`;
-                    banner.classList.remove('hidden');
-                    lucide.createIcons();
-                    return;
-                }
-            }
-
-            const futureDay = schedule.find(d => d.date > todayStr && d.tasks.length > 0);
-            if (futureDay) {
-                const formattedNextDate = formatDateNL(futureDay.date, true);
-                document.getElementById('reminder-banner-time').textContent = `Melding ingesteld op ${userData.reminderTime || '16:00'}`;
-                document.getElementById('reminder-banner-title').textContent = `Vandaag ben je vrij van leertaken! 🎉`;
-                document.getElementById('reminder-banner-text').textContent = `Je eerstvolgende leermoment staat gepland op ${formattedNextDate}. We sturen je dan een berichtje op ${userData.contact}.`;
-                banner.classList.remove('hidden');
-                lucide.createIcons();
-            } else {
-                banner.classList.add('hidden');
-            }
-        }
-
-        // Functie om de naam op te slaan
-        function saveName() {
-            const nameElem = document.getElementById('user-name');
-            let name = nameElem.innerText.trim();
-            if (name === "") {
-                name = "Student";
-                nameElem.innerText = name;
-            }
-            localStorage.setItem('studyflow_username', name);
-            
-            const savedUserStr = localStorage.getItem('studyflow_user');
-            if (savedUserStr) {
-                const userData = JSON.parse(savedUserStr);
-                userData.name = name;
-                localStorage.setItem('studyflow_user', JSON.stringify(userData));
-            }
-            checkStudyReminders();
-            showToast('Naam opgeslagen!', 'info');
-        }
-
-        function showToast(message, type = 'info') {
-            const container = document.getElementById('toast-container');
-            const toast = document.createElement('div');
-            
-            const bgColors = {
-                success: 'bg-[var(--color-30-red)] text-white border border-[var(--color-10-dark-red)]/30',
-                error: 'bg-[var(--color-10-dark-red)] text-white border border-white/20',
-                info: 'bg-[var(--color-10-dark-red)] text-white border border-white/20'
+            userProfile = {
+                name: nameVal,
+                contact: contactVal,
+                notifications: notifVal,
+                reminderTime: timeVal
             };
 
-            toast.className = `${bgColors[type]} px-4 py-3 rounded-xl shadow-lg text-sm font-medium flex items-center justify-between gap-3 pointer-events-auto fade-in`;
-            toast.innerHTML = `
-                <span>${message}</span>
-                <button onclick="this.parentElement.remove()" class="text-white/80 hover:text-white">
-                    <i data-lucide="x" class="w-4 h-4"></i>
-                </button>
-            `;
-            container.appendChild(toast);
-            lucide.createIcons();
+            const userNameEl = document.getElementById('user-name');
+            if (userNameEl) userNameEl.textContent = nameVal;
 
-            setTimeout(() => {
-                if (toast.parentElement) toast.remove();
-            }, 4000);
+            document.getElementById('login-screen')?.classList.add('hidden');
+            checkStudyReminders();
+            showToast(`Welkom ${nameVal}! Je profiel is opgeslagen.`, 'success');
+        });
+
+        function logoutUser() {
+            document.getElementById('login-screen')?.classList.remove('hidden');
         }
 
-        // Formulier afhandeling
-        document.getElementById('subject-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-
-            const name = document.getElementById('subject-name').value.trim();
-            const color = document.getElementById('subject-color').value;
-            const examDateStr = document.getElementById('exam-date').value;
-            const difficulty = parseInt(document.getElementById('difficulty').value);
-            const daysInAdvance = parseInt(document.getElementById('days-in-advance').value);
-            const rawTopics = document.getElementById('topics-input').value;
-
-            const today = new Date();
-            today.setHours(0, 0, 0, 0);
-            const examDate = new Date(examDateStr);
-            examDate.setHours(0, 0, 0, 0);
-
-            if (examDate <= today) {
-                showToast('Kies een examendatum die in de toekomst ligt.', 'error');
-                return;
+        function saveName() {
+            const userNameEl = document.getElementById('user-name');
+            if (userNameEl) {
+                const newName = userNameEl.textContent.trim() || 'Student';
+                userNameEl.textContent = newName;
+                userProfile.name = newName;
             }
+        }
+
+        // Navigatie tussen pagina's
+        function switchPage(pageName) {
+            document.querySelectorAll('.page-section').forEach(sec => sec.classList.add('hidden'));
+            const activeSection = document.getElementById('page-' + pageName);
+            if (activeSection) activeSection.classList.remove('hidden');
+
+            ['home', 'planning', 'vakken'].forEach(tab => {
+                const btn = document.getElementById('tab-' + tab);
+                if (!btn) return;
+                if (tab === pageName) {
+                    btn.className = 'flex flex-col items-center justify-center py-1 rounded-xl text-[var(--color-30-red)] font-bold transition';
+                } else {
+                    btn.className = 'flex flex-col items-center justify-center py-1 rounded-xl text-[var(--color-10-dark-red)]/55 font-medium transition';
+                }
+            });
+            lucide.createIcons();
+        }
+
+        // Max uren slider live update
+        document.getElementById('max-hours')?.addEventListener('input', (e) => {
+            const disp = document.getElementById('max-hours-display');
+            if (disp) disp.textContent = `${parseFloat(e.target.value).toFixed(1)} uur`;
+        });
+
+        // Nieuw vak toevoegen
+        document.getElementById('subject-form')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('subject-name')?.value.trim();
+            const color = document.getElementById('subject-color')?.value || 'red';
+            const difficulty = parseInt(document.getElementById('difficulty')?.value || '2', 10);
+            const examDate = document.getElementById('exam-date')?.value;
+            const daysInAdvance = parseInt(document.getElementById('days-in-advance')?.value || '7', 10);
+            const rawTopics = document.getElementById('topics-input')?.value || '';
 
             const topics = rawTopics
                 .split(/[\n,]+/)
                 .map(t => t.trim())
                 .filter(t => t.length > 0);
 
-            if (topics.length === 0) {
-                showToast('Voer minimaal één hoofdstuk of paragraaf in.', 'error');
+            if (!name || !examDate || topics.length === 0) {
+                showToast('Vul alle verplichte velden en minimaal één onderwerp in.', 'warning');
                 return;
             }
-
-            const isChapterHeader = (item) => /^(hoofdstuk|hfdst|h)\s*\d+([:.\-\s]|$)/i.test(item);
-            const hasParagraphs = topics.some(t => !isChapterHeader(t));
-            const filteredTopics = hasParagraphs ? topics.filter(t => !isChapterHeader(t)) : topics;
 
             const newSubject = {
                 id: 'subj_' + Date.now(),
                 name,
                 color,
-                examDate: examDateStr,
                 difficulty,
-                daysInAdvance,
-                topics: filteredTopics
+                examDate,
+                daysInAdvance: Math.max(1, daysInAdvance),
+                topics
             };
 
             subjects.push(newSubject);
-            
             document.getElementById('subject-name').value = '';
             document.getElementById('topics-input').value = '';
 
             renderSubjects();
             generateSchedule();
-            showToast(`Vak "${name}" toegevoegd met ${filteredTopics.length} paragrafen/onderwerpen!`, 'success');
+            showToast(`"${name}" toegevoegd aan je planning!`, 'success');
+            switchPage('planning');
         });
 
-        function removeSubject(id) {
-            subjects = subjects.filter(s => s.id !== id);
+        function removeSubject(subjectId) {
+            subjects = subjects.filter(s => s.id !== subjectId);
+            // Verwijder ook afgevinkte taken van dit vak
+            Array.from(completedTasks).forEach(taskId => {
+                if (taskId.startsWith(`task_${subjectId}_`)) {
+                    completedTasks.delete(taskId);
+                    delete completedTaskDates[taskId];
+                }
+            });
             renderSubjects();
             generateSchedule();
             showToast('Vak verwijderd uit je planning.', 'info');
         }
 
         function renderSubjects() {
-            const list = document.getElementById('subjects-list');
+            const container = document.getElementById('subjects-list');
             const countBadge = document.getElementById('subject-count');
-            countBadge.textContent = `${subjects.length} ${subjects.length === 1 ? 'vak' : 'vakken'}`;
+            if (countBadge) {
+                countBadge.textContent = `${subjects.length} ${subjects.length === 1 ? 'vak' : 'vakken'}`;
+            }
+            if (!container) return;
 
             if (subjects.length === 0) {
-                list.innerHTML = `
-                    <div class="text-center py-6 px-4 border-2 border-dashed border-[var(--blood-red)]/20 rounded-xl bg-[var(--almond-cream)]/35">
-                        <p class="text-sm text-[var(--blood-red)]/80 font-medium">Nog geen vakken toegevoegd</p>
-                        <p class="text-xs text-[var(--blood-red)]/60 mt-1">Vul hierboven je vak en leerstof in om te starten.</p>
+                container.innerHTML = `
+                    <div class="text-center py-5 px-3 bg-[var(--color-60-beige)]/40 rounded-xl border border-dashed border-[var(--color-30-red)]/25">
+                        <p class="text-xs text-[var(--color-10-dark-red)]/70">Nog geen vakken toegevoegd. Gebruik het formulier hierboven om te starten!</p>
                     </div>
                 `;
                 return;
             }
 
-            const sortedSubjects = [...subjects].sort((a, b) => new Date(a.examDate) - new Date(b.examDate));
+            const diffLabels = { 1: 'Makkelijk', 2: 'Gemiddeld', 3: 'Pittig' };
 
-            list.innerHTML = sortedSubjects.map(subj => {
+            container.innerHTML = subjects.map(subj => {
                 const style = colorStyles[subj.color] || defaultColorStyle;
-                const formattedDate = formatDateNL(subj.examDate);
-                const diffLabels = { 1: 'Makkelijk', 2: 'Gemiddeld', 3: 'Pittig' };
-
                 return `
-                    <div class="p-3.5 rounded-xl border ${style.border} ${style.bg} transition relative group">
-                        <div class="flex justify-between items-start gap-2">
-                            <div>
-                                <div class="flex items-center gap-2">
-                                    <span class="w-2.5 h-2.5 rounded-full ${style.dot}"></span>
-                                    <h3 class="font-bold text-sm text-[var(--color-10-dark-red)]">${escapeHTML(subj.name)}</h3>
-                                </div>
-                                <div class="flex flex-wrap items-center gap-2 mt-1.5 text-xs text-[var(--color-10-dark-red)]/75">
-                                    <span class="flex items-center gap-1 font-medium">
-                                        <i data-lucide="calendar" class="w-3.5 h-3.5 text-[var(--color-30-red)]"></i> ${formattedDate}
-                                    </span>
-                                    <span>•</span>
-                                    <span>Start: ${subj.daysInAdvance}d vooraf</span>
-                                    <span>•</span>
-                                    <span>${diffLabels[subj.difficulty]}</span>
-                                </div>
+                    <div class="p-3 rounded-xl border ${style.border} ${style.bg} flex items-center justify-between gap-2">
+                        <div class="min-w-0">
+                            <div class="flex items-center gap-1.5">
+                                <span class="w-2.5 h-2.5 rounded-full ${style.dot} flex-shrink-0"></span>
+                                <h4 class="text-xs font-extrabold ${style.text} truncate">${escapeHTML(subj.name)}</h4>
+                                <span class="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-white/70 ${style.text}">${diffLabels[subj.difficulty] || 'Gemiddeld'}</span>
                             </div>
-                            <button onclick="removeSubject('${subj.id}')" class="text-[var(--color-10-dark-red)]/50 hover:text-[var(--color-10-dark-red)] p-1 rounded-lg transition" title="Vak verwijderen">
-                                <i data-lucide="x" class="w-4 h-4"></i>
-                            </button>
+                            <p class="text-[11px] text-[var(--color-10-dark-red)]/75 mt-1">
+                                Examen: <strong>${formatDateNL(subj.examDate)}</strong> • ${subj.topics.length} ${subj.topics.length === 1 ? 'onderwerp' : 'onderwerpen'}
+                            </p>
                         </div>
-                        <div class="mt-2.5 pt-2 border-t border-[var(--color-30-red)]/15 flex flex-wrap gap-1.5">
-                            ${subj.topics.map(t => `<span class="text-[11px] bg-[var(--color-60-surface)] text-[var(--color-10-dark-red)] px-2 py-0.5 rounded-md border border-[var(--color-30-red)]/20">${escapeHTML(t)}</span>`).join('')}
-                        </div>
+                        <button type="button" onclick="removeSubject('${subj.id}')" class="p-2 text-[var(--color-30-red)] active:text-[var(--color-10-dark-red)] rounded-lg flex-shrink-0" title="Vak verwijderen">
+                            <i data-lucide="trash-2" class="w-4 h-4"></i>
+                        </button>
                     </div>
                 `;
             }).join('');
-
             lucide.createIcons();
         }
 
-        // KERNALGORITME AANGEPAST VOOR DAYS IN ADVANCE (Vult ALLE gekozen dagen)
-        function generateSchedule(notify = false) {
-            if (subjects.length === 0) {
-                schedule = [];
-                renderSchedule();
-                updateStats();
-                return;
-            }
+        // Planningsalgoritme
+        function generateSchedule(notify = false, options = {}) {
+            renderBlockedDates();
+            const maxHoursPerDay = parseFloat(document.getElementById('max-hours')?.value || 3);
+            const maxMinutesPerDay = Math.round(maxHoursPerDay * 60);
+            const mode = options.mode || autoRescheduleMode || 'spread'; // 'spread' (meer leren op resterende dagen) of 'shift' (opschuiven)
+            const extraBlockedDates = new Set(options.skipDates || []);
 
             const today = new Date();
             today.setHours(0, 0, 0, 0);
-            let allTasks = [];
+            const todayIso = formatDateISO(today);
 
-            subjects.forEach(subj => {
-                const examDate = new Date(subj.examDate);
-                examDate.setHours(0, 0, 0, 0);
-
-                const startDate = new Date(examDate);
-                startDate.setDate(startDate.getDate() - (subj.daysInAdvance || 7));
-                
-                if (startDate < today) {
-                    startDate.setTime(today.getTime());
-                }
-
-                const diffTime = examDate - startDate;
-                const availableDays = Math.max(1, Math.ceil(diffTime / (1000 * 60 * 60 * 24)));
-                const baseDuration = subj.difficulty === 1 ? 35 : (subj.difficulty === 2 ? 50 : 70);
-
-                const reviewDate = new Date(examDate);
-                reviewDate.setDate(reviewDate.getDate() - 1);
-                const reviewDateStr = reviewDate >= today ? formatDateISO(reviewDate) : formatDateISO(today);
-
-                allTasks.push({
-                    id: `${subj.id}_final_review`,
-                    subjectId: subj.id,
-                    subjectName: subj.name,
-                    color: subj.color,
-                    examDate: examDate,
-                    startDate: startDate,
-                    topic: `Totale herhaling: ${subj.name}`,
-                    duration: subj.difficulty === 3 ? 60 : 45,
-                    method: studyMethods.review,
-                    forcedDate: reviewDateStr
-                });
-
-                const studyDaysCount = Math.max(0, availableDays - 1);
-
-                if (studyDaysCount > 0) {
-                    const sessionPool = [];
-                    subj.topics.forEach((topic) => {
-                        sessionPool.push({
-                            topic: topic,
-                            duration: baseDuration,
-                            method: studyMethods.learn
-                        });
-                    });
-                    subj.topics.forEach((topic, idx) => {
-                        sessionPool.push({
-                            topic: `${topic} (Oefenen)`,
-                            duration: Math.round(baseDuration * 0.8),
-                            method: idx % 2 === 0 ? studyMethods.practice : studyMethods.recall
-                        });
-                    });
-
-                    const totalSessions = Math.max(studyDaysCount, sessionPool.length);
-
-                    for (let i = 0; i < totalSessions; i++) {
-                        const dayOffset = i < studyDaysCount 
-                            ? i 
-                            : Math.floor(((i - studyDaysCount) / Math.max(1, totalSessions - studyDaysCount)) * studyDaysCount);
-
-                        const targetDate = new Date(startDate);
-                        targetDate.setDate(startDate.getDate() + dayOffset);
-
-                        let sessionTemplate;
-                        if (i < sessionPool.length) {
-                            sessionTemplate = sessionPool[i];
-                        } else {
-                            const topicName = subj.topics[i % subj.topics.length];
-                            const extraMethods = [studyMethods.recall, studyMethods.practice];
-                            sessionTemplate = {
-                                topic: `${topicName} (Extra herhaling)`,
-                                duration: Math.round(baseDuration * 0.7),
-                                method: extraMethods[i % extraMethods.length]
-                            };
+            // Detecteer taken die eerder op een dag vóór vandaag stonden maar nog niet zijn afgevinkt
+            const previousOverdueTaskIds = new Set();
+            schedule.forEach(d => {
+                if (d.date < todayIso) {
+                    d.tasks.forEach(t => {
+                        if (!completedTasks.has(t.id)) {
+                            previousOverdueTaskIds.add(t.id);
                         }
-
-                        allTasks.push({
-                            id: `${subj.id}_day_${dayOffset}_task_${i}`,
-                            subjectId: subj.id,
-                            subjectName: subj.name,
-                            color: subj.color,
-                            examDate: examDate,
-                            startDate: startDate,
-                            topic: sessionTemplate.topic,
-                            duration: sessionTemplate.duration,
-                            method: sessionTemplate.method,
-                            forcedDate: formatDateISO(targetDate)
-                        });
-                    }
+                    });
                 }
             });
 
-            const dayMap = new Map();
-
-            function getDayBucket(dateStr) {
-                if (!dayMap.has(dateStr)) {
-                    dayMap.set(dateStr, {
-                        date: dateStr,
-                        totalMinutes: 0,
-                        tasks: [],
-                        exams: []
-                    });
-                }
-                return dayMap.get(dateStr);
+            if (subjects.length === 0) {
+                schedule = [];
+                lastAutoAdjustedCount = 0;
+                renderSchedule();
+                updateStats();
+                updateHomeOverview();
+                checkStudyReminders();
+                return;
             }
 
+            // Bepaal vroegste en uiterste datum (inclusief eventueel al afgevinkte dagen)
+            let earliestDate = new Date(today);
+            Object.values(completedTaskDates).forEach(dStr => {
+                const d = new Date(dStr);
+                d.setHours(0, 0, 0, 0);
+                if (d < earliestDate) earliestDate = d;
+            });
+
+            let latestExamDate = new Date(today);
+            subjects.forEach(s => {
+                const d = new Date(s.examDate);
+                d.setHours(0, 0, 0, 0);
+                if (d > latestExamDate) latestExamDate = d;
+            });
+
+            // Bouw alle dagen op vanaf vroegste datum t/m de laatste examendatum
+            const dayMap = new Map();
+            const cursor = new Date(earliestDate);
+            while (cursor <= latestExamDate) {
+                const iso = formatDateISO(cursor);
+                const blockInfo = blockedSlots.find(b => b.date === iso) || null;
+                let availableMinutes = maxMinutesPerDay;
+
+                if (blockInfo) {
+                    if (blockInfo.allDay) {
+                        availableMinutes = 0;
+                    } else {
+                        const [sh, sm] = blockInfo.startTime.split(':').map(Number);
+                        const [eh, em] = blockInfo.endTime.split(':').map(Number);
+                        const blockedHours = Math.max(0.5, ((eh * 60 + em) - (sh * 60 + sm)) / 60);
+                        const factor = Math.max(0.35, 1 - (blockedHours / 12));
+                        availableMinutes = Math.max(30, Math.round((maxMinutesPerDay * factor) / 15) * 15);
+                    }
+                }
+
+                dayMap.set(iso, {
+                    date: iso,
+                    tasks: [],
+                    exams: [],
+                    blockInfo: blockInfo,
+                    availableMinutes: availableMinutes,
+                    usedMinutes: 0
+                });
+                cursor.setDate(cursor.getDate() + 1);
+            }
+
+            // Koppel examens aan hun examendag en plan leertaken in
             subjects.forEach(subj => {
-                const bucket = getDayBucket(subj.examDate);
-                bucket.exams.push(subj);
+                const examIso = subj.examDate;
+                if (dayMap.has(examIso)) {
+                    dayMap.get(examIso).exams.push(subj);
+                }
+
+                const examDateObj = new Date(examIso);
+                examDateObj.setHours(0, 0, 0, 0);
+
+                // Startdatum berekenen o.b.v. daysInAdvance (maar nooit in het verleden voor nieuwe taken)
+                const idealStart = new Date(examDateObj);
+                idealStart.setDate(idealStart.getDate() - subj.daysInAdvance);
+                const startDate = idealStart < today ? new Date(today) : idealStart;
+
+                // Verzamel beschikbare leerdagen vanaf startDate (minimaal vandaag) vóór het examen
+                const validDays = [];
+                const dCursor = new Date(startDate);
+                while (dCursor < examDateObj) {
+                    const iso = formatDateISO(dCursor);
+                    const bucket = dayMap.get(iso);
+                    const isSkipped = extraBlockedDates.has(iso);
+                    if (bucket && !isSkipped && !(bucket.blockInfo && bucket.blockInfo.allDay)) {
+                        validDays.push(bucket);
+                    }
+                    dCursor.setDate(dCursor.getDate() + 1);
+                }
+
+                // Fallback: als alle dagen geblokkeerd of geskipt zijn, gebruik vandaag of morgen vóór examen
+                if (validDays.length === 0) {
+                    const fallbackCursor = new Date(today);
+                    while (fallbackCursor < examDateObj) {
+                        const iso = formatDateISO(fallbackCursor);
+                        if (dayMap.has(iso) && !(dayMap.get(iso).blockInfo && dayMap.get(iso).blockInfo.allDay)) {
+                            validDays.push(dayMap.get(iso));
+                        }
+                        fallbackCursor.setDate(fallbackCursor.getDate() + 1);
+                    }
+                }
+
+                // Duur per paragraaf/onderwerp o.b.v. moeilijkheid
+                const baseDuration = subj.difficulty === 1 ? 30 : subj.difficulty === 3 ? 60 : 45;
+                const methodKeys = ['learn', 'recall', 'practice'];
+
+                // Bouw volledige lijst van taken voor dit vak
+                const allSubjectTasks = subj.topics.map((topic, idx) => ({
+                    id: `task_${subj.id}_${idx}`,
+                    subjectId: subj.id,
+                    subjectName: subj.name,
+                    subjectColor: subj.color,
+                    topic: topic,
+                    duration: baseDuration,
+                    methodKey: methodKeys[idx % methodKeys.length],
+                    isReview: false
+                }));
+
+                // Eindherhaling toevoegen als er meerdere dagen zijn
+                const totalSpanDays = Math.max(1, Math.round((examDateObj - startDate) / (1000 * 60 * 60 * 24)));
+                if (totalSpanDays >= 2 || validDays.length >= 2) {
+                    allSubjectTasks.push({
+                        id: `task_${subj.id}_review`,
+                        subjectId: subj.id,
+                        subjectName: subj.name,
+                        subjectColor: subj.color,
+                        topic: `Eindherhaling: ${subj.name}`,
+                        duration: Math.min(60, baseDuration),
+                        methodKey: 'review',
+                        isReview: true
+                    });
+                }
+
+                // Splits taken in: 1) Al afgevinkte taken (blijven staan) en 2) Openstaande taken (worden verdeeld)
+                const openTasks = [];
+                allSubjectTasks.forEach(task => {
+                    if (completedTasks.has(task.id)) {
+                        const doneDate = completedTaskDates[task.id] || todayIso;
+                        const targetDay = dayMap.get(doneDate) || dayMap.get(todayIso);
+                        if (targetDay) {
+                            targetDay.tasks.push(task);
+                            targetDay.usedMinutes += task.duration;
+                        }
+                    } else {
+                        openTasks.push(task);
+                    }
+                });
+
+                if (validDays.length === 0 || openTasks.length === 0) return;
+
+                // Verdeel openstaande taken over de resterende beschikbare dagen
+                if (mode === 'shift') {
+                    // 'shift': schuif taken zoveel mogelijk naar achteren richting het examen (dag voor examen = herhaling)
+                    const totalOpen = openTasks.length;
+                    openTasks.forEach((task, idx) => {
+                        let targetIdx;
+                        if (task.isReview) {
+                            targetIdx = validDays.length - 1;
+                        } else if (totalOpen <= validDays.length) {
+                            // Schuif op naar de laatste beschikbare dagen vóór het examen
+                            const offset = validDays.length - totalOpen;
+                            targetIdx = Math.min(validDays.length - 1, offset + idx);
+                        } else {
+                            // Meer taken dan dagen: verdeel evenredig en voeg samen op dagen
+                            targetIdx = Math.min(
+                                validDays.length - 1,
+                                Math.floor((idx / totalOpen) * validDays.length)
+                            );
+                        }
+                        const chosenBucket = validDays[targetIdx];
+                        chosenBucket.tasks.push(task);
+                        chosenBucket.usedMinutes += task.duration;
+                    });
+                } else {
+                    // 'spread': verdeel alle openstaande taken gelijkmatig over alle overgebleven dagen (extra werk per dag bij achterstand)
+                    const hasReview = openTasks.some(t => t.isReview) && validDays.length > 1;
+                    const learnDaysCount = hasReview ? validDays.length - 1 : validDays.length;
+                    const learnTasks = openTasks.filter(t => !t.isReview);
+
+                    let learnIdx = 0;
+                    openTasks.forEach(task => {
+                        let targetIdx;
+                        if (task.isReview) {
+                            targetIdx = validDays.length - 1;
+                        } else {
+                            targetIdx = Math.min(
+                                learnDaysCount - 1,
+                                Math.floor((learnIdx / Math.max(1, learnTasks.length)) * learnDaysCount)
+                            );
+                            learnIdx++;
+                        }
+
+                        let chosenBucket = validDays[targetIdx];
+                        // Kijk of een andere dag relatief minder belast is
+                        if (chosenBucket.usedMinutes + task.duration > chosenBucket.availableMinutes) {
+                            const lessBusy = validDays.slice(0, task.isReview ? validDays.length : learnDaysCount).reduce((best, curr) =>
+                                (curr.availableMinutes - curr.usedMinutes) > (best.availableMinutes - best.usedMinutes) ? curr : best
+                            , chosenBucket);
+                            if ((lessBusy.availableMinutes - lessBusy.usedMinutes) > (chosenBucket.availableMinutes - chosenBucket.usedMinutes)) {
+                                chosenBucket = lessBusy;
+                            }
+                        }
+
+                        chosenBucket.tasks.push(task);
+                        chosenBucket.usedMinutes += task.duration;
+                    });
+                }
             });
 
-            allTasks.forEach(task => {
-                const bucket = getDayBucket(task.forcedDate);
-                bucket.tasks.push(task);
-                bucket.totalMinutes += task.duration;
-            });
+            // Filter lege dagen weg
+            schedule = Array.from(dayMap.values()).filter(day =>
+                day.tasks.length > 0 || day.exams.length > 0 || (day.blockInfo && !day.blockInfo.allDay)
+            );
 
-            schedule = Array.from(dayMap.values())
-                .filter(day => day.tasks.length > 0 || day.exams.length > 0)
-                .sort((a, b) => new Date(a.date) - new Date(b.date));
+            // Onthoud hoeveel openstaande taken automatisch vanuit gemiste dagen zijn herverdeeld
+            if (previousOverdueTaskIds.size > 0) {
+                lastAutoAdjustedCount = previousOverdueTaskIds.size;
+            }
 
             renderSchedule();
             updateStats();
+            updateHomeOverview();
             checkStudyReminders();
 
             if (notify) {
-                showToast('Planning is opnieuw geoptimaliseerd!', 'success');
+                showToast('Planning is bijgewerkt!', 'success');
             }
         }
 
-        function toggleTask(taskId) {
-            if (completedTasks.has(taskId)) completedTasks.delete(taskId);
-            else completedTasks.add(taskId);
-            renderSchedule();
-            updateStats();
-            checkStudyReminders();
+        // Wissel tussen verdelen (meer per dag) of opschuiven voor automatische herplanning
+        function setAutoRescheduleMode(mode) {
+            autoRescheduleMode = mode;
+            const spreadBtn = document.getElementById('mode-btn-spread');
+            const shiftBtn = document.getElementById('mode-btn-shift');
+            if (spreadBtn && shiftBtn) {
+                if (mode === 'spread') {
+                    spreadBtn.className = 'bg-[var(--color-30-red)] text-white font-bold text-[11px] py-2 px-2.5 rounded-xl shadow-xs transition';
+                    shiftBtn.className = 'bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/30 text-[var(--color-10-dark-red)] font-bold text-[11px] py-2 px-2.5 rounded-xl transition';
+                } else {
+                    shiftBtn.className = 'bg-[var(--color-30-red)] text-white font-bold text-[11px] py-2 px-2.5 rounded-xl shadow-xs transition';
+                    spreadBtn.className = 'bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/30 text-[var(--color-10-dark-red)] font-bold text-[11px] py-2 px-2.5 rounded-xl transition';
+                }
+            }
+            generateSchedule(false, { mode });
+            showToast(
+                mode === 'shift'
+                    ? 'Modus gewijzigd: openstaande taken schuiven op richting je examens.'
+                    : 'Modus gewijzigd: openstaande taken worden verdeeld over je leerdagen.',
+                'info'
+            );
         }
 
-        function setFilter(filterType) {
-            currentFilter = filterType;
-            document.querySelectorAll('.filter-btn').forEach(btn => {
-                btn.classList.remove('bg-[var(--color-30-red)]', 'text-white', 'font-bold');
-                btn.classList.add('text-[var(--color-10-dark-red)]/75', 'font-semibold');
+        // Herplan onafgemaakte taken van gemiste dagen of wanneer je een dag overslaat
+        function rescheduleUnfinishedTasks(mode = 'spread', skipDateIso = null) {
+            autoRescheduleMode = mode;
+            const skipDates = [];
+            if (skipDateIso) {
+                skipDates.push(skipDateIso);
+                // Sla deze dag ook direct op als geblokkeerde dag zodat hij niet direct terugkomt bij een latere refresh
+                blockedSlots = blockedSlots.filter(s => s.date !== skipDateIso);
+                blockedSlots.push({
+                    id: 'blk_' + Date.now(),
+                    date: skipDateIso,
+                    allDay: true,
+                    startTime: null,
+                    endTime: null
+                });
+                blockedSlots.sort((a, b) => a.date.localeCompare(b.date));
+            }
+
+            generateSchedule(false, { mode, skipDates });
+
+            if (skipDateIso) {
+                showToast(
+                    mode === 'shift'
+                        ? `${formatDateNL(skipDateIso)} overgeslagen — je planning is opgeschoven!`
+                        : `${formatDateNL(skipDateIso)} overgeslagen — het leerwerk is verdeeld over de andere dagen!`,
+                    'success'
+                );
+            } else {
+                showToast(
+                    mode === 'shift'
+                        ? 'Openstaande taken zijn opgeschoven richting je examens!'
+                        : 'Openstaande taken zijn verdeeld over je resterende leerdagen!',
+                    'success'
+                );
+            }
+        }
+
+        function setFilter(filter) {
+            currentFilter = filter;
+            ['all', 'todo', 'done'].forEach(f => {
+                const btn = document.getElementById('filter-' + f);
+                if (!btn) return;
+                if (f === filter) {
+                    btn.className = 'filter-btn active py-1.5 rounded-lg text-xs font-bold bg-[var(--color-30-red)] text-white transition';
+                } else {
+                    btn.className = 'filter-btn py-1.5 rounded-lg text-xs font-semibold text-[var(--color-10-dark-red)]/75 transition';
+                }
             });
-            const activeBtn = document.getElementById(`filter-${filterType}`);
-            activeBtn.classList.remove('text-[var(--color-10-dark-red)]/75', 'font-semibold');
-            activeBtn.classList.add('bg-[var(--color-30-red)]', 'text-white', 'font-bold');
             renderSchedule();
+        }
+
+        function toggleTaskDone(taskId) {
+            const todayIso = formatDateISO(new Date());
+            if (completedTasks.has(taskId)) {
+                completedTasks.delete(taskId);
+                delete completedTaskDates[taskId];
+            } else {
+                completedTasks.add(taskId);
+                // Onthoud op welke dag deze taak stond of vandaag is afgevinkt
+                const scheduledDay = schedule.find(d => d.tasks.some(t => t.id === taskId));
+                completedTaskDates[taskId] = scheduledDay ? scheduledDay.date : todayIso;
+            }
+            renderSchedule();
+            updateStats();
+            updateHomeOverview();
+            checkStudyReminders();
         }
 
         function renderSchedule() {
             const container = document.getElementById('schedule-container');
+            const catchupBanner = document.getElementById('catchup-banner');
+            if (!container) return;
 
-            if (schedule.length === 0) {
+            const todayIso = formatDateISO(new Date());
+
+            // Toon melding wanneer gemiste taken automatisch zijn meegenomen naar de resterende dagen
+            if (catchupBanner) {
+                const overdueTasks = schedule
+                    .filter(d => d.date < todayIso)
+                    .flatMap(d => d.tasks.filter(t => !completedTasks.has(t.id)));
+
+                if (overdueTasks.length > 0) {
+                    // Direct automatisch herplannen zonder dat de leerling eerst op een knop hoeft te drukken
+                    lastAutoAdjustedCount = overdueTasks.length;
+                    generateSchedule(false, { mode: autoRescheduleMode });
+                    return;
+                }
+
+                if (lastAutoAdjustedCount > 0) {
+                    document.getElementById('catchup-title').textContent = `${lastAutoAdjustedCount} gemiste ${lastAutoAdjustedCount === 1 ? 'taak is' : 'taken zijn'} automatisch ingehaald!`;
+                    document.getElementById('catchup-desc').textContent = autoRescheduleMode === 'shift'
+                        ? 'Je planning is automatisch opgeschoven naar de komende dagen.'
+                        : 'Het werk van de gemiste dag is automatisch verdeeld over je resterende leerdagen.';
+                    catchupBanner.classList.remove('hidden');
+                } else {
+                    catchupBanner.classList.add('hidden');
+                }
+            }
+
+            if (subjects.length === 0 || schedule.length === 0) {
                 container.innerHTML = `
-                    <div class="text-center py-8 px-3">
-                        <div class="w-14 h-14 bg-[var(--color-30-red)]/15 text-[var(--color-30-red)] rounded-2xl flex items-center justify-center mx-auto mb-3">
-                            <i data-lucide="calendar-plus" class="w-7 h-7"></i>
-                        </div>
-                        <h3 class="text-sm font-bold text-[var(--color-10-dark-red)]">Nog geen planning</h3>
-                        <p class="text-xs text-[var(--color-10-dark-red)]/70 mt-1 mb-4">
-                            Voeg eerst een vak en je paragrafen toe.
-                        </p>
-                        <button onclick="switchPage('vakken')" class="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-[var(--color-30-red)] active:bg-[var(--color-10-dark-red)] px-4 py-2.5 rounded-xl transition shadow-sm">
-                            <i data-lucide="plus" class="w-4 h-4"></i>
-                            <span>Vak Toevoegen</span>
+                    <div class="text-center py-8 px-4 bg-[var(--color-60-beige)]/40 rounded-2xl border border-dashed border-[var(--color-30-red)]/25">
+                        <i data-lucide="calendar-plus" class="w-8 h-8 text-[var(--color-30-red)] mx-auto mb-2"></i>
+                        <p class="text-xs font-bold text-[var(--color-10-dark-red)]">Je planning is nog leeg</p>
+                        <p class="text-[11px] text-[var(--color-10-dark-red)]/70 mt-1 mb-3">Voeg eerst een vak en leerstof toe om automatisch een schema te maken.</p>
+                        <button onclick="switchPage('vakken')" class="bg-[var(--color-30-red)] text-white text-xs font-bold px-4 py-2 rounded-xl shadow-xs">
+                            Vak toevoegen
                         </button>
                     </div>
                 `;
@@ -982,341 +1137,473 @@
                 return;
             }
 
-            const todayStr = formatDateISO(new Date());
-            const tomorrow = new Date(); tomorrow.setDate(tomorrow.getDate() + 1);
-            const tomorrowStr = formatDateISO(tomorrow);
-            
-            let html = '<div class="space-y-4">';
-
-            schedule.forEach(day => {
-                const visibleTasks = day.tasks.filter(task => {
-                    const isDone = completedTasks.has(task.id);
+            const html = schedule.map(day => {
+                const visibleTasks = day.tasks.filter(t => {
+                    const isDone = completedTasks.has(t.id);
                     if (currentFilter === 'todo') return !isDone;
                     if (currentFilter === 'done') return isDone;
                     return true;
                 });
 
-                if (visibleTasks.length === 0 && day.exams.length === 0) return;
-
-                const allDayTasksDone = day.tasks.length > 0 && day.tasks.every(t => completedTasks.has(t.id));
-                const doneTasksCount = day.tasks.filter(t => completedTasks.has(t.id)).length;
-
-                const dateObj = new Date(day.date + 'T00:00:00');
-                const dayName = dateObj.toLocaleDateString('nl-NL', { weekday: 'short' });
-                const dayNum = dateObj.getDate();
-                const monthName = dateObj.toLocaleDateString('nl-NL', { month: 'short' });
-                
-                let cardBorderClass = allDayTasksDone ? "border-[var(--color-10-dark-red)] ring-2 ring-[var(--color-10-dark-red)]/20" : "border-[var(--color-30-red)]/25";
-                let highlightClass = allDayTasksDone ? "bg-[var(--color-30-red)]/15 border-b border-[var(--color-30-red)]/30" : "bg-[var(--color-60-beige)] border-b border-[var(--color-30-red)]/20";
-                let tagHtml = "";
-                
-                if (allDayTasksDone) {
-                    tagHtml = '<span class="text-[10px] font-extrabold uppercase tracking-wider bg-[var(--color-10-dark-red)] text-white px-2.5 py-0.5 rounded-full absolute -top-2.5 right-4 shadow-sm z-10 flex items-center gap-1"><i data-lucide="check-circle-2" class="w-3 h-3"></i> Dag afgerond!</span>';
-                } else if (day.date === todayStr) {
-                    highlightClass = "bg-[var(--color-30-red)]/10 border-b border-[var(--color-30-red)]/30";
-                    tagHtml = '<span class="text-[10px] font-bold uppercase tracking-wider bg-[var(--color-30-red)] text-white px-2 py-0.5 rounded-full absolute -top-2.5 right-4 shadow-sm z-10">Vandaag</span>';
-                } else if (day.date === tomorrowStr) {
-                    tagHtml = '<span class="text-[10px] font-bold uppercase tracking-wider bg-[var(--color-10-dark-red)] text-white px-2 py-0.5 rounded-full absolute -top-2.5 right-4 shadow-sm z-10">Morgen</span>';
+                if (visibleTasks.length === 0 && day.exams.length === 0 && !(day.blockInfo && !day.blockInfo.allDay)) {
+                    return '';
                 }
 
-                const totalHours = (day.totalMinutes / 60).toFixed(1).replace('.0', '');
+                const totalDayTasks = day.tasks.length;
+                const doneDayTasks = day.tasks.filter(t => completedTasks.has(t.id)).length;
+                const allDayTasksDone = totalDayTasks > 0 && doneDayTasks === totalDayTasks;
+                const isToday = day.date === todayIso;
+                const isPast = day.date < todayIso;
+                const hasUnfinishedTasks = totalDayTasks > doneDayTasks;
 
-                html += `
-                    <div class="border ${cardBorderClass} rounded-2xl overflow-visible bg-[var(--color-60-surface)] fade-in shadow-sm flex flex-col relative mt-2 transition-all">
-                        ${tagHtml}
-                        
-                        <!-- Dag Header -->
-                        <div class="${highlightClass} px-4 py-3 rounded-t-2xl flex items-center justify-between transition-colors">
-                            <div class="flex items-center gap-3">
-                                <div class="text-center rounded-lg border shadow-sm min-w-[3rem] py-1 ${allDayTasksDone ? 'bg-[var(--color-10-dark-red)] border-[var(--color-10-dark-red)] text-white' : 'bg-[var(--color-60-surface)] border-[var(--color-30-red)]/25'}">
-                                    <span class="block text-[10px] uppercase font-bold leading-none ${allDayTasksDone ? 'text-[var(--color-60-beige)]' : 'text-[var(--color-30-red)]'}">${dayName}</span>
-                                    <span class="block text-lg font-black leading-tight ${allDayTasksDone ? 'text-white' : 'text-[var(--color-10-dark-red)]'}">${dayNum}</span>
-                                </div>
-                                <div>
-                                    <span class="font-bold text-sm capitalize block text-[var(--color-10-dark-red)]">${monthName}</span>
-                                    ${day.tasks.length > 0 ? `
-                                        <span class="text-[10px] font-bold ${allDayTasksDone ? 'text-[var(--color-10-dark-red)]' : 'text-[var(--color-10-dark-red)]/70'}">
-                                            ${doneTasksCount}/${day.tasks.length} afgevinkt
-                                        </span>
-                                    ` : ''}
-                                </div>
-                            </div>
-                            <div class="text-right">
-                                <div class="text-xs font-medium flex items-center gap-1 justify-end text-[var(--color-10-dark-red)]">
-                                    <i data-lucide="${allDayTasksDone ? 'check-circle' : 'clock'}" class="w-3.5 h-3.5 text-[var(--color-30-red)]"></i> ${totalHours} u
-                                </div>
-                                <div class="text-[10px] text-[var(--color-10-dark-red)]/65 mt-0.5">${day.totalMinutes} min totaal</div>
+                const dayCardBorder = allDayTasksDone
+                    ? 'border-[var(--color-10-dark-red)] bg-[var(--color-60-beige)]/45'
+                    : isToday
+                        ? 'border-[var(--color-30-red)] bg-[var(--color-60-surface)]'
+                        : 'border-[var(--color-30-red)]/20 bg-[var(--color-60-surface)]';
+
+                const partialBlockBanner = (day.blockInfo && !day.blockInfo.allDay) ? `
+                    <div class="mb-2.5 px-3 py-2 rounded-xl bg-[var(--color-60-beige)] border border-[var(--color-30-red)]/25 flex items-center gap-2 text-[11px] font-semibold text-[var(--color-10-dark-red)]">
+                        <i data-lucide="clock" class="w-3.5 h-3.5 text-[var(--color-30-red)] flex-shrink-0"></i>
+                        <span>Niet beschikbaar van <strong>${day.blockInfo.startTime}</strong> tot <strong>${day.blockInfo.endTime}</strong> (aangepaste dag)</span>
+                    </div>
+                ` : '';
+
+                const examsHtml = day.exams.map(ex => `
+                    <div class="mb-2.5 p-3 rounded-xl bg-[#f8e2e1] border border-[#bf4342]/40 flex items-center justify-between">
+                        <div class="flex items-center gap-2">
+                            <i data-lucide="graduation-cap" class="w-4 h-4 text-[#8c1c13]"></i>
+                            <div>
+                                <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#bf4342] block">Examendag</span>
+                                <span class="text-xs font-extrabold text-[#8c1c13]">${escapeHTML(ex.name)}</span>
                             </div>
                         </div>
+                        <span class="text-[11px] font-bold bg-white/80 text-[#8c1c13] px-2.5 py-1 rounded-lg">Succes!</span>
+                    </div>
+                `).join('');
 
-                        <!-- Takenlijst -->
-                        <div class="p-3 flex-grow flex flex-col gap-2.5 ${allDayTasksDone ? 'bg-[var(--color-30-red)]/5' : 'bg-[var(--color-60-bg)]'} rounded-b-2xl">
-                            ${day.exams.map(exam => `
-                                <div class="bg-[var(--color-30-red)] text-white border border-[var(--color-10-dark-red)] p-2.5 rounded-xl flex items-center gap-3 shadow-sm">
-                                    <div class="p-1.5 bg-[var(--color-10-dark-red)] text-white rounded-lg shadow-sm"><i data-lucide="award" class="w-4 h-4"></i></div>
-                                    <div>
-                                        <p class="text-[10px] font-bold uppercase tracking-wider text-[var(--color-60-beige)]">Examendag</p>
-                                        <p class="text-xs font-bold text-white">${escapeHTML(exam.name)}</p>
+                const tasksHtml = visibleTasks.map(task => {
+                    const isDone = completedTasks.has(task.id);
+                    const style = colorStyles[task.subjectColor] || defaultColorStyle;
+                    const method = studyMethods[task.methodKey] || studyMethods.learn;
+
+                    return `
+                        <div class="p-3 rounded-xl border-2 transition ${isDone ? 'bg-[#e7f3e8] border-[#2e7d32]/45' : `${style.bg} ${style.border}`}">
+                            <div class="flex items-start gap-2.5">
+                                <button type="button" onclick="toggleTaskDone('${task.id}')"
+                                    class="mt-0.5 w-6 h-6 rounded-lg border-2 flex items-center justify-center flex-shrink-0 transition ${isDone ? 'bg-[#2e7d32] border-[#2e7d32] text-white shadow-xs' : 'bg-white border-[var(--color-30-red)]/40 text-transparent'}">
+                                    <i data-lucide="check" class="w-4 h-4 stroke-[3]"></i>
+                                </button>
+                                <div class="flex-grow min-w-0">
+                                    <div class="flex items-center justify-between gap-1.5 flex-wrap">
+                                        <span class="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-md bg-white/80 ${isDone ? 'text-[#2e7d32]' : style.text}">
+                                            ${escapeHTML(task.subjectName)}
+                                        </span>
+                                        <div class="flex items-center gap-1.5">
+                                            ${isDone ? '<span class="text-[10px] font-extrabold bg-[#2e7d32] text-white px-2 py-0.5 rounded-full">Geleerd ✓</span>' : ''}
+                                            <span class="text-[11px] font-bold text-[var(--color-10-dark-red)]/75">${task.duration} min</span>
+                                        </div>
+                                    </div>
+                                    <p class="text-xs font-bold mt-1.5 ${isDone ? 'line-through decoration-2 decoration-[#2e7d32] text-[#1b5e20]' : 'text-[var(--color-10-dark-red)]'}">
+                                        ${escapeHTML(task.topic)}
+                                    </p>
+                                    <div class="flex items-center justify-between mt-2 pt-2 border-t border-black/5">
+                                        <span class="text-[10px] font-semibold text-[var(--color-10-dark-red)]/70 flex items-center gap-1">
+                                            <i data-lucide="${method.icon}" class="w-3 h-3"></i>
+                                            <span>${method.label}</span>
+                                        </span>
+                                        ${!isDone ? `
+                                            <button type="button" onclick="openStudyTimer('${task.id}')" class="text-[10px] font-bold bg-[var(--color-30-red)] text-white px-2.5 py-1 rounded-lg flex items-center gap-1 active:bg-[var(--color-10-dark-red)] transition">
+                                                <i data-lucide="play" class="w-2.5 h-2.5"></i>
+                                                <span>Start (${task.duration}m)</span>
+                                            </button>
+                                        ` : ''}
                                     </div>
                                 </div>
-                            `).join('')}
+                            </div>
+                        </div>
+                    `;
+                }).join('');
 
-                            ${visibleTasks.map(task => {
-                                const style = colorStyles[task.color] || defaultColorStyle;
-                                const isDone = completedTasks.has(task.id);
-
-                                return `
-                                    <div onclick="toggleTask('${task.id}')" 
-                                        class="cursor-pointer p-3.5 rounded-xl border transition-all flex items-start gap-3 group relative overflow-hidden ${isDone ? 'border-[var(--color-10-dark-red)]/40 bg-[var(--color-60-beige)] shadow-none' : 'bg-[var(--color-60-surface)] border-[var(--color-30-red)]/25 shadow-sm hover:border-[var(--color-30-red)]'}">
-                                        
-                                        <!-- Kleur indicator lijn -->
-                                        <div class="absolute left-0 top-0 bottom-0 w-1.5 ${isDone ? 'bg-[var(--color-10-dark-red)]' : style.dot}"></div>
-
-                                        <div class="mt-0.5 flex-shrink-0 pl-1">
-                                            <div class="w-6 h-6 rounded-lg border-2 flex items-center justify-center transition-all ${isDone ? 'bg-[var(--color-10-dark-red)] border-[var(--color-10-dark-red)] text-white shadow-sm scale-105' : 'bg-[var(--color-60-surface)] border-[var(--color-30-red)]/40 group-hover:border-[var(--color-30-red)]'}">
-                                                ${isDone ? '<i data-lucide="check" class="w-4 h-4 stroke-[3]"></i>' : ''}
-                                            </div>
-                                        </div>
-                                        <div class="flex-grow min-w-0">
-                                            <div class="flex justify-between items-start gap-1 mb-1.5">
-                                                <div class="flex items-center gap-1.5 min-w-0">
-                                                    <span class="text-[10px] font-bold px-2 py-0.5 rounded-md ${isDone ? 'bg-[var(--color-30-red)]/20 text-[var(--color-10-dark-red)]' : style.badge} truncate">
-                                                        ${escapeHTML(task.subjectName)}
-                                                    </span>
-                                                    ${isDone ? '<span class="text-[10px] font-extrabold uppercase tracking-wider bg-[var(--color-10-dark-red)] text-white px-2 py-0.5 rounded-md flex items-center gap-0.5 flex-shrink-0"><i data-lucide="check" class="w-2.5 h-2.5 stroke-[3]"></i> Geleerd</span>' : ''}
-                                                </div>
-                                                <span class="text-[10px] font-semibold flex items-center gap-1 flex-shrink-0 px-1.5 py-0.5 rounded-md border ${isDone ? 'bg-[var(--color-60-surface)] text-[var(--color-10-dark-red)] border-[var(--color-10-dark-red)]/25' : 'text-[var(--color-10-dark-red)] bg-[var(--color-60-beige)] border-[var(--color-30-red)]/20'}">
-                                                    <i data-lucide="timer" class="w-3 h-3 text-[var(--color-30-red)]"></i> ${task.duration}m
-                                                </span>
-                                            </div>
-                                            <h4 class="font-bold text-xs leading-tight mb-1.5 ${isDone ? 'line-through decoration-[var(--color-10-dark-red)] decoration-2 text-[var(--color-10-dark-red)]/70' : 'text-[var(--color-10-dark-red)]'}">
-                                                ${escapeHTML(task.topic)}
-                                            </h4>
-                                            <div class="flex items-center justify-between gap-2 mt-2">
-                                                <div class="flex items-center gap-1.5 text-[10px] font-medium min-w-0 ${isDone ? 'text-[var(--color-10-dark-red)]/80' : 'text-[var(--color-10-dark-red)]/70'}">
-                                                    <i data-lucide="${isDone ? 'check-circle-2' : task.method.icon}" class="w-3.5 h-3.5 flex-shrink-0 text-[var(--color-30-red)]"></i>
-                                                    <span class="truncate">${isDone ? 'Afgevinkt & klaar' : task.method.title}</span>
-                                                </div>
-                                                ${!isDone ? `
-                                                    <button type="button" onclick="event.stopPropagation(); openStudyTimer('${task.id}')" 
-                                                        class="text-[10px] font-bold bg-[var(--color-30-red)] active:bg-[var(--color-10-dark-red)] text-white px-2.5 py-1 rounded-lg transition flex items-center gap-1 flex-shrink-0 shadow-sm">
-                                                        <i data-lucide="play" class="w-3 h-3"></i>
-                                                        <span>Timer</span>
-                                                    </button>
-                                                ` : ''}
-                                            </div>
-                                        </div>
-                                    </div>
-                                `;
-                            }).join('')}
+                return `
+                    <div class="p-3.5 rounded-2xl border-2 shadow-xs transition ${dayCardBorder}">
+                        <div class="flex items-center justify-between gap-2 mb-2.5">
+                            <div class="flex items-center gap-2">
+                                <span class="px-2.5 py-1 rounded-xl text-xs font-extrabold ${allDayTasksDone ? 'bg-[var(--color-10-dark-red)] text-white' : isToday ? 'bg-[var(--color-30-red)] text-white' : 'bg-[var(--color-60-beige)] text-[var(--color-10-dark-red)]'}">
+                                    ${formatDateNL(day.date, true)}
+                                </span>
+                                ${isToday ? '<span class="text-[10px] font-bold text-[var(--color-30-red)] uppercase">Vandaag</span>' : ''}
+                                ${isPast && hasUnfinishedTasks ? '<span class="text-[10px] font-bold text-[var(--color-30-red)] bg-[var(--color-30-red)]/10 px-2 py-0.5 rounded-md">Gemist</span>' : ''}
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                ${allDayTasksDone
+                                    ? '<span class="text-[10px] font-extrabold bg-[var(--color-10-dark-red)] text-white px-2.5 py-1 rounded-full">Dag afgerond! ✓</span>'
+                                    : totalDayTasks > 0
+                                        ? `<span class="text-[11px] font-bold text-[var(--color-10-dark-red)]/70">${doneDayTasks}/${totalDayTasks}</span>`
+                                        : ''
+                                }
+                                ${!allDayTasksDone && hasUnfinishedTasks && day.date >= todayIso ? `
+                                    <button type="button" onclick="rescheduleUnfinishedTasks('spread', '${day.date}')"
+                                        class="text-[10px] font-bold text-[var(--color-30-red)] bg-[var(--color-60-beige)] border border-[var(--color-30-red)]/25 active:bg-[var(--color-30-red)] active:text-white px-2 py-1 rounded-lg transition"
+                                        title="Lukt leren vandaag niet? Verdeel deze taken over andere dagen">
+                                        Dag skippen
+                                    </button>
+                                ` : ''}
+                            </div>
+                        </div>
+                        ${partialBlockBanner}
+                        ${examsHtml}
+                        <div class="space-y-2.5">
+                            ${tasksHtml}
                         </div>
                     </div>
                 `;
-            });
-
-            html += '</div>';
-
-            if (html === '<div class="space-y-4"></div>') {
-                html = `<div class="text-center py-6"><p class="text-xs text-[var(--color-10-dark-red)]/70">Geen taken gevonden voor dit filter.</p></div>`;
-            }
+            }).join('');
 
             container.innerHTML = html;
             lucide.createIcons();
         }
 
-        function updateStats() {
-            let totalMinutes = 0; let totalTasks = 0; let doneCount = 0;
-            schedule.forEach(day => {
-                totalMinutes += day.totalMinutes;
-                day.tasks.forEach(t => {
-                    totalTasks++;
-                    if (completedTasks.has(t.id)) doneCount++;
-                });
+        // Geblokkeerde datums en tijdvakken beheren
+        function toggleBlockedTimeInputs() {
+            const allDayCheckbox = document.getElementById('blocked-all-day');
+            const timeRangeBox = document.getElementById('blocked-time-range');
+            if (!allDayCheckbox || !timeRangeBox) return;
+            if (allDayCheckbox.checked) {
+                timeRangeBox.classList.add('hidden');
+            } else {
+                timeRangeBox.classList.remove('hidden');
+            }
+        }
+
+        function addBlockedDate() {
+            const dateInput = document.getElementById('blocked-date-input');
+            const allDay = document.getElementById('blocked-all-day')?.checked ?? true;
+            const startTime = document.getElementById('blocked-start-time')?.value || '14:00';
+            const endTime = document.getElementById('blocked-end-time')?.value || '18:00';
+
+            if (!dateInput || !dateInput.value) {
+                showToast('Kies eerst een datum.', 'warning');
+                return;
+            }
+
+            if (!allDay && startTime >= endTime) {
+                showToast('De eindtijd moet later zijn dan de begintijd.', 'warning');
+                return;
+            }
+
+            const dateVal = dateInput.value;
+            // Vervang bestaande blokkade op dezelfde datum
+            blockedSlots = blockedSlots.filter(s => s.date !== dateVal);
+            blockedSlots.push({
+                id: 'blk_' + Date.now(),
+                date: dateVal,
+                allDay: allDay,
+                startTime: allDay ? null : startTime,
+                endTime: allDay ? null : endTime
             });
-            const studyDays = schedule.filter(d => d.tasks.length > 0).length;
-            const totalHours = (totalMinutes / 60).toFixed(1).replace('.0', '');
-            const progress = totalTasks === 0 ? 0 : Math.round((doneCount / totalTasks) * 100);
+            blockedSlots.sort((a, b) => a.date.localeCompare(b.date));
+            dateInput.value = '';
 
-            document.getElementById('stat-days').textContent = studyDays;
-            document.getElementById('stat-hours').textContent = `${totalHours} u`;
-            document.getElementById('stat-progress').textContent = `${progress}%`;
+            generateSchedule();
+            showToast(
+                allDay
+                    ? `${formatDateNL(dateVal)} gemarkeerd als vrije dag!`
+                    : `${formatDateNL(dateVal)} (${startTime}–${endTime}) geblokkeerd!`,
+                'success'
+            );
+        }
 
-            if (document.getElementById('home-stat-subjects')) {
-                document.getElementById('home-stat-subjects').textContent = subjects.length;
-                document.getElementById('home-stat-done').textContent = `${doneCount} van de ${totalTasks}`;
-                
-                const nextExamContainer = document.getElementById('home-next-exam');
-                if (subjects.length > 0) {
-                    const sorted = [...subjects].sort((a, b) => new Date(a.examDate) - new Date(b.examDate));
-                    const next = sorted[0];
-                    
-                    const today = new Date();
-                    today.setHours(0, 0, 0, 0);
-                    const examDate = new Date(next.examDate);
-                    examDate.setHours(0, 0, 0, 0);
-                    
-                    const daysLeft = Math.max(0, Math.ceil((examDate - today) / (1000 * 60 * 60 * 24)));
-                    const style = colorStyles[next.color] || defaultColorStyle;
-                    
-                    nextExamContainer.innerHTML = `
-                        <div class="w-full p-4 rounded-xl border ${style.border} ${style.bg} flex items-center justify-between shadow-sm">
-                            <div class="text-left">
-                                <h4 class="font-bold text-sm text-[var(--color-10-dark-red)]">${escapeHTML(next.name)}</h4>
-                                <p class="text-xs font-medium text-[var(--color-10-dark-red)]/75 mt-1 flex items-center gap-1">
-                                    <i data-lucide="calendar" class="w-3.5 h-3.5 text-[var(--color-30-red)]"></i> ${formatDateNL(next.examDate)}
-                                </p>
-                            </div>
-                            <div class="text-right bg-[var(--color-60-surface)] px-3.5 py-2 rounded-lg border ${style.border}">
-                                <span class="block text-xl font-black text-[var(--color-30-red)]">${daysLeft}</span>
-                                <span class="text-[10px] font-bold uppercase tracking-wider text-[var(--color-10-dark-red)]/70">${daysLeft === 1 ? 'Dag' : 'Dagen'}</span>
-                            </div>
-                        </div>
-                    `;
-                } else {
-                    nextExamContainer.innerHTML = `
-                        <div class="p-3.5 bg-[var(--color-60-beige)] rounded-xl border border-[var(--color-30-red)]/15 w-full text-center">
-                            <p class="text-xs text-[var(--color-10-dark-red)]/75">Nog geen examens gepland.</p>
-                        </div>
-                    `;
-                }
+        function removeBlockedDate(id) {
+            blockedSlots = blockedSlots.filter(s => s.id !== id);
+            generateSchedule();
+            showToast('Moment verwijderd uit niet-beschikbare tijden.', 'info');
+        }
+
+        function renderBlockedDates() {
+            const container = document.getElementById('blocked-dates-list');
+            if (!container) return;
+
+            if (blockedSlots.length === 0) {
+                container.innerHTML = `<span class="text-[11px] text-[var(--color-10-dark-red)]/60 italic">Geen vrije dagen of bezette tijden ingesteld.</span>`;
+                return;
             }
-        }
 
-        function clearAllData() {
-            subjects = []; schedule = []; completedTasks.clear();
-            renderSubjects(); renderSchedule(); updateStats();
-            switchPage('vakken');
-            showToast('Alles gewist.', 'info');
-        }
-
-        function formatDateISO(date) {
-            const year = date.getFullYear();
-            const month = String(date.getMonth() + 1).padStart(2, '0');
-            const day = String(date.getDate()).padStart(2, '0');
-            return `${year}-${month}-${day}`;
-        }
-
-        function formatDateNL(dateStr, includeWeekday = false) {
-            const date = new Date(dateStr);
-            const options = { day: 'numeric', month: 'long' };
-            if (includeWeekday) options.weekday = 'long';
-            const formatted = date.toLocaleDateString('nl-NL', options);
-            return formatted.charAt(0).toUpperCase() + formatted.slice(1);
-        }
-
-        function escapeHTML(str) {
-            return str.replace(/[&<>'"]/g, tag => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', "'": '&#39;', '"': '&quot;' }[tag]));
-        }
-
-        // ==========================================
-        // INTERACTIEVE STUDIE TIMER LOGICA
-        // ==========================================
-        let timerInterval = null;
-        let timerSecondsLeft = 0;
-        let timerInitialSeconds = 0;
-        let timerIsRunning = false;
-        let activeTimerTaskId = null;
-
-        function openStudyTimer(taskId) {
-            let foundTask = null;
-            for (const day of schedule) {
-                const match = day.tasks.find(t => t.id === taskId);
-                if (match) {
-                    foundTask = match;
-                    break;
-                }
-            }
-            if (!foundTask) return;
-
-            clearInterval(timerInterval);
-            timerIsRunning = false;
-            activeTimerTaskId = taskId;
-
-            timerInitialSeconds = foundTask.duration * 60;
-            timerSecondsLeft = timerInitialSeconds;
-
-            document.getElementById('timer-subject-badge').textContent = foundTask.subjectName;
-            document.getElementById('timer-topic-title').textContent = `${foundTask.topic} (${foundTask.duration} min)`;
-            document.getElementById('timer-status-text').textContent = 'Klik op Start Timer om te beginnen met leren';
-            
-            updateTimerDisplay();
-            updateTimerButtonUI();
-
-            const widget = document.getElementById('study-timer-widget');
-            widget.classList.remove('hidden');
+            container.innerHTML = blockedSlots.map(slot => `
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/30 text-[11px] font-bold text-[var(--color-10-dark-red)]">
+                    <i data-lucide="${slot.allDay ? 'calendar-x' : 'clock'}" class="w-3 h-3 text-[var(--color-30-red)]"></i>
+                    <span>${formatDateNL(slot.date)} ${slot.allDay ? '(hele dag)' : `(${slot.startTime}–${slot.endTime})`}</span>
+                    <button type="button" onclick="removeBlockedDate('${slot.id}')" class="text-[var(--color-30-red)] active:text-[var(--color-10-dark-red)] ml-0.5 font-extrabold">×</button>
+                </span>
+            `).join('');
             lucide.createIcons();
         }
 
-        function toggleTimerRunning() {
-            if (timerSecondsLeft <= 0) {
-                timerSecondsLeft = timerInitialSeconds;
-            }
+        // Statistieken & Home overzicht bijwerken
+        function updateStats() {
+            const allTasks = schedule.flatMap(d => d.tasks);
+            const totalMinutes = allTasks.reduce((sum, t) => sum + t.duration, 0);
+            const doneCount = allTasks.filter(t => completedTasks.has(t.id)).length;
+            const pct = allTasks.length > 0 ? Math.round((doneCount / allTasks.length) * 100) : 0;
+            const activeStudyDays = schedule.filter(d => d.tasks.length > 0).length;
 
-            if (timerIsRunning) {
-                clearInterval(timerInterval);
-                timerIsRunning = false;
-                document.getElementById('timer-status-text').textContent = 'Timer gepauzeerd';
-            } else {
-                timerIsRunning = true;
-                document.getElementById('timer-status-text').textContent = 'Bezig met leren... Succes!';
-                timerInterval = setInterval(() => {
-                    if (timerSecondsLeft > 0) {
-                        timerSecondsLeft--;
-                        updateTimerDisplay();
-                    } else {
-                        clearInterval(timerInterval);
-                        timerIsRunning = false;
-                        document.getElementById('timer-status-text').textContent = 'Tijd is om! Goed gewerkt 🎉';
-                        updateTimerButtonUI();
-                        showToast('Je leersessie is afgelopen! Goed gedaan!', 'success');
-                    }
-                }, 1000);
-            }
-            updateTimerButtonUI();
+            const statDaysEl = document.getElementById('stat-days');
+            const statHoursEl = document.getElementById('stat-hours');
+            const statProgressEl = document.getElementById('stat-progress');
+
+            if (statDaysEl) statDaysEl.textContent = activeStudyDays;
+            if (statHoursEl) statHoursEl.textContent = `${(totalMinutes / 60).toFixed(1)} u`;
+            if (statProgressEl) statProgressEl.textContent = `${pct}%`;
         }
 
-        function resetStudyTimer() {
-            clearInterval(timerInterval);
-            timerIsRunning = false;
-            timerSecondsLeft = timerInitialSeconds;
-            document.getElementById('timer-status-text').textContent = 'Timer gereset';
+        function updateHomeOverview() {
+            const allTasks = schedule.flatMap(d => d.tasks);
+            const doneCount = allTasks.filter(t => completedTasks.has(t.id)).length;
+
+            const subjStatEl = document.getElementById('home-stat-subjects');
+            const doneStatEl = document.getElementById('home-stat-done');
+            const nextExamEl = document.getElementById('home-next-exam');
+
+            if (subjStatEl) subjStatEl.textContent = subjects.length;
+            if (doneStatEl) doneStatEl.textContent = `${doneCount} / ${allTasks.length}`;
+
+            if (!nextExamEl) return;
+            if (subjects.length === 0) {
+                nextExamEl.innerHTML = `
+                    <div class="p-3.5 bg-[var(--color-60-beige)] rounded-xl border border-[var(--color-30-red)]/15">
+                        <p class="text-xs text-[var(--color-10-dark-red)]/75">Nog geen examens gepland.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            const sorted = [...subjects].sort((a, b) => a.examDate.localeCompare(b.examDate));
+            const upcoming = sorted.find(s => new Date(s.examDate) >= today) || sorted[0];
+            const examDate = new Date(upcoming.examDate);
+            examDate.setHours(0, 0, 0, 0);
+            const diffDays = Math.max(0, Math.round((examDate - today) / (1000 * 60 * 60 * 24)));
+
+            nextExamEl.innerHTML = `
+                <div class="p-3.5 bg-[var(--color-60-beige)] rounded-xl border border-[var(--color-30-red)]/25 flex items-center justify-between text-left">
+                    <div>
+                        <p class="text-xs font-extrabold text-[var(--color-10-dark-red)]">${escapeHTML(upcoming.name)}</p>
+                        <p class="text-[11px] text-[var(--color-10-dark-red)]/75 mt-0.5">${formatDateNL(upcoming.examDate)}</p>
+                    </div>
+                    <span class="px-3 py-1.5 rounded-xl bg-[var(--color-30-red)] text-white text-xs font-extrabold">
+                        ${diffDays === 0 ? 'Vandaag!' : `Over ${diffDays} dgn`}
+                    </span>
+                </div>
+            `;
+        }
+
+        function checkStudyReminders() {
+            const banner = document.getElementById('study-reminder-banner');
+            if (!banner) return;
+
+            const todayIso = formatDateISO(new Date());
+            const todayBucket = schedule.find(d => d.date === todayIso);
+            const openToday = todayBucket ? todayBucket.tasks.filter(t => !completedTasks.has(t.id)) : [];
+
+            if (userProfile.notifications && openToday.length > 0) {
+                document.getElementById('reminder-banner-time').textContent = `Herinnering (${userProfile.reminderTime || '16:00'})`;
+                document.getElementById('reminder-banner-title').textContent = `Vandaag ${openToday.length} ${openToday.length === 1 ? 'leertaak' : 'leertaken'} gepland!`;
+                document.getElementById('reminder-banner-text').textContent = `Begin met ${openToday[0].subjectName}: ${openToday[0].topic}.`;
+                banner.classList.remove('hidden');
+            } else {
+                banner.classList.add('hidden');
+            }
+        }
+
+        // Studie Timer Logica
+        function openStudyTimer(taskId) {
+            const task = schedule.flatMap(d => d.tasks).find(t => t.id === taskId);
+            if (!task) return;
+
+            pauseTimer();
+            activeTimerTask = task;
+            timerDurationSeconds = (task.duration || 45) * 60;
+            timerRemainingSeconds = timerDurationSeconds;
+
+            document.getElementById('timer-subject-badge').textContent = task.subjectName;
+            document.getElementById('timer-topic-title').textContent = task.topic;
+            document.getElementById('timer-status-text').textContent = 'Klaar om te starten';
             updateTimerDisplay();
-            updateTimerButtonUI();
+
+            const widget = document.getElementById('study-timer-widget');
+            if (widget) widget.classList.remove('hidden');
+            lucide.createIcons();
         }
 
         function closeStudyTimer() {
-            clearInterval(timerInterval);
-            timerIsRunning = false;
-            activeTimerTaskId = null;
-            document.getElementById('study-timer-widget').classList.add('hidden');
+            pauseTimer();
+            activeTimerTask = null;
+            const widget = document.getElementById('study-timer-widget');
+            if (widget) widget.classList.add('hidden');
         }
 
-        function completeCurrentTimerTask() {
-            if (activeTimerTaskId && !completedTasks.has(activeTimerTaskId)) {
-                toggleTask(activeTimerTaskId);
-                showToast('Leertaak afgevinkt! Lekker bezig!', 'success');
-            }
-            closeStudyTimer();
-        }
-
-        function updateTimerDisplay() {
-            const mins = Math.floor(timerSecondsLeft / 60);
-            const secs = timerSecondsLeft % 60;
-            document.getElementById('timer-display').textContent = 
-                `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
-        }
-
-        function updateTimerButtonUI() {
-            const btn = document.getElementById('timer-toggle-btn');
-            if (timerIsRunning) {
-                btn.className = "col-span-2 bg-[var(--color-60-beige)] text-[var(--color-10-dark-red)] font-bold py-2.5 px-4 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-md";
-                btn.innerHTML = `<i data-lucide="pause" class="w-4 h-4 text-[var(--color-30-red)]"></i><span>Pauzeren</span>`;
+        function toggleTimerRunning() {
+            if (isTimerRunning) {
+                pauseTimer();
             } else {
-                btn.className = "col-span-2 bg-[var(--color-30-red)] active:opacity-90 text-white font-bold py-2.5 px-4 rounded-xl text-xs transition flex items-center justify-center gap-1.5 shadow-md";
-                btn.innerHTML = `<i data-lucide="play" class="w-4 h-4"></i><span>Start Timer</span>`;
+                startTimer();
+            }
+        }
+
+        function startTimer() {
+            if (isTimerRunning) return;
+            isTimerRunning = true;
+            const toggleBtn = document.getElementById('timer-toggle-btn');
+            if (toggleBtn) {
+                toggleBtn.innerHTML = `<i data-lucide="pause" class="w-4 h-4"></i><span>Pauzeren</span>`;
+            }
+            document.getElementById('timer-status-text').textContent = 'Focus-sessie bezig...';
+            lucide.createIcons();
+
+            timerInterval = setInterval(() => {
+                if (timerRemainingSeconds > 0) {
+                    timerRemainingSeconds--;
+                    updateTimerDisplay();
+                } else {
+                    pauseTimer();
+                    document.getElementById('timer-status-text').textContent = 'Tijd is om! Goed gewerkt!';
+                    showToast('Je studiesessie zit erop! Vink je taak af.', 'success');
+                }
+            }, 1000);
+        }
+
+        function pauseTimer() {
+            isTimerRunning = false;
+            if (timerInterval) {
+                clearInterval(timerInterval);
+                timerInterval = null;
+            }
+            const toggleBtn = document.getElementById('timer-toggle-btn');
+            if (toggleBtn) {
+                toggleBtn.innerHTML = `<i data-lucide="play" class="w-4 h-4"></i><span>Start Timer</span>`;
+            }
+            if (document.getElementById('timer-status-text') && timerRemainingSeconds > 0) {
+                document.getElementById('timer-status-text').textContent = 'Gepauzeerd';
             }
             lucide.createIcons();
         }
+
+        function resetStudyTimer() {
+            pauseTimer();
+            timerRemainingSeconds = timerDurationSeconds;
+            updateTimerDisplay();
+            document.getElementById('timer-status-text').textContent = 'Klaar om te starten';
+        }
+
+        function updateTimerDisplay() {
+            const mins = Math.floor(timerRemainingSeconds / 60);
+            const secs = timerRemainingSeconds % 60;
+            const display = document.getElementById('timer-display');
+            if (display) {
+                display.textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+            }
+        }
+
+        function completeCurrentTimerTask() {
+            if (!activeTimerTask) return;
+            const id = activeTimerTask.id;
+            if (!completedTasks.has(id)) {
+                toggleTaskDone(id);
+            }
+            showToast(`"${activeTimerTask.topic}" afgevinkt!`, 'success');
+            closeStudyTimer();
+        }
+
+        // Alles wissen
+        function clearAllData() {
+            subjects = [];
+            schedule = [];
+            completedTasks.clear();
+            completedTaskDates = {};
+            blockedSlots = [];
+            lastAutoAdjustedCount = 0;
+            closeStudyTimer();
+            renderSubjects();
+            renderBlockedDates();
+            generateSchedule();
+            showToast('Alle vakken en planningen zijn gewist.', 'info');
+        }
+
+        // Datum & tekst hulpfuncties
+        function formatDateISO(dateObj) {
+            const y = dateObj.getFullYear();
+            const m = String(dateObj.getMonth() + 1).padStart(2, '0');
+            const d = String(dateObj.getDate()).padStart(2, '0');
+            return `${y}-${m}-${d}`;
+        }
+
+        function formatDateNL(isoStr, includeWeekday = false) {
+            if (!isoStr) return '';
+            const [y, m, d] = isoStr.split('-').map(Number);
+            const date = new Date(y, m - 1, d);
+            const options = includeWeekday
+                ? { weekday: 'short', day: 'numeric', month: 'short' }
+                : { day: 'numeric', month: 'short', year: 'numeric' };
+            return date.toLocaleDateString('nl-NL', options);
+        }
+
+        function escapeHTML(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#039;');
+        }
+
+        function showToast(message, type = 'info') {
+            const container = document.getElementById('toast-container');
+            if (!container) return;
+
+            const toast = document.createElement('div');
+            const bgClass = type === 'success'
+                ? 'bg-[var(--color-10-dark-red)] border-[var(--color-30-red)]'
+                : type === 'warning'
+                    ? 'bg-[var(--color-30-red)] border-[var(--color-10-dark-red)]'
+                    : 'bg-[var(--color-10-dark-red)] border-white/20';
+
+            toast.className = `${bgClass} text-white text-xs font-semibold px-4 py-3 rounded-2xl shadow-xl border flex items-center justify-between gap-2 fade-in pointer-events-auto`;
+            toast.innerHTML = `<span>${escapeHTML(message)}</span>`;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.style.opacity = '0';
+                toast.style.transition = 'opacity 0.25s ease';
+                setTimeout(() => toast.remove(), 260);
+            }, 3000);
+        }
+
+        // Initialisatie bij laden
+        window.onload = function () {
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 7);
+            const examInput = document.getElementById('exam-date');
+            if (examInput) {
+                examInput.value = formatDateISO(tomorrow);
+            }
+            renderSubjects();
+            renderBlockedDates();
+            generateSchedule();
+            lucide.createIcons();
+
+            // Controleer elke minuut automatisch of de dag is versprongen (bijv. na middernacht)
+            // zodat niet-afgevinkte taken van gisteren direct automatisch opnieuw worden ingedeeld
+            let lastKnownDayIso = formatDateISO(new Date());
+            setInterval(() => {
+                const currentDayIso = formatDateISO(new Date());
+                if (currentDayIso !== lastKnownDayIso) {
+                    lastKnownDayIso = currentDayIso;
+                    generateSchedule(false, { mode: autoRescheduleMode });
+                    showToast('Nieuwe dag! Niet-afgevinkte taken van gisteren zijn automatisch herpland.', 'info');
+                }
+            }, 60000);
+        };
     </script>
 </body>
 </html>
