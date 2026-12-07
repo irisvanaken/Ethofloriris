@@ -3,7 +3,7 @@
 PlanIT
 
 ## Klantwens
-[Wie is de klant en wat wil die kunnen doen?]
+
 Sam, Curtis, Nadine ze willen hun examens inplannen en kunnen zien wanneer ze moeten leren. 
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/irisvanaken/Ethofloriris/issues/8)
