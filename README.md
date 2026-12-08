@@ -17,7 +17,7 @@ ze willen hun examens inplannen en kunnen zien wanneer ze moeten leren, zodat zi
 Als het tijd is om te leren kijk je hoeveel tijd je volgens de app moet leren en klik je op de timer om te starten met leren. Timer om? Dan vink je af wat je moest en ga je door naar het volgende. Zo zie je ondertussen je vooruitgang en ben je klaar voor de dag, vink je alles af en ga je de volgende dag precies zo verder. 
 
 ## Code en demo
-- [Broncode](https://github.com/TEAM/REPO)
-- [Open de demo](https://JULLIE-DEMO)
+- [Broncode]([https://github.com/TEAM/REPO](https://github.com/irisvanaken/Ethofloriris.git))
+- [Open de demo](https://irisvanaken.github.io/Ethofloriris/))
 https://script.google.com/a/macros/fiorettileerling.nl/s/AKfycbzbg94dugcfDiMfwZszf_wOBWFkeP2qGvEz9YiUx9oVdQxCUSJTCrWAT-Ck-jIIhFxz/exec
 
