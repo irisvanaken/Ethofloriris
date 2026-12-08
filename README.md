@@ -4,7 +4,9 @@ PlanIT
 
 ## Klantwens
 
-Dit zijn onze klanten Sam, Curtis, Nadine ze willen hun examens inplannen en kunnen zien wanneer ze moeten leren, zodat zij minder stress hebben om ook nog een hele planning te maken.
+Dit zijn onze klanten; Sam, Curtis, Nadine 
+
+ze willen hun examens inplannen en kunnen zien wanneer ze moeten leren, zodat zij minder stress hebben om ook nog een hele planning te maken.
 ## Hoofdissues
 - [D) Klantvraag en ontwerp](https://github.com/irisvanaken/Ethofloriris/issues/8)
 - [E) Bouw en eerste tests](https://github.com/irisvanaken/Ethofloriris/issues/9)
