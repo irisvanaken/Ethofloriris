@@ -73,7 +73,6 @@ function loadPlanitData(contactId) {
     }
 
     const rows = dataSheet.getRange(2, 1, lastRow - 1, 11).getValues();
-    // Zoek op Contact_ID, of pak de laatst opgeslagen rij als er geen ID is meegegeven
     let matchedRow = null;
     if (cleanId) {
       matchedRow = rows.find(r => String(r[0]).trim().toLowerCase() === cleanId) || null;
@@ -165,6 +164,51 @@ function savePlanitData(payload) {
     ]);
 
     return { success: true, savedAt: nowStr };
+  } catch (err) {
+    return { success: false, error: err.message };
+  }
+}
+
+/**
+ * Verwijdert alle vakken, taken en vrije momenten van een leerling in de Spreadsheet
+ * nadat de leerling dit in de prullenbak-melding heeft bevestigd.
+ */
+function clearPlanitData(contactId, studentName) {
+  try {
+    const { dataSheet, logSheet } = ensureSheetsExist_();
+    const contactKey = String(contactId || studentName || 'standaard').trim();
+    const cleanKey = contactKey.toLowerCase();
+    const nowStr = Utilities.formatDate(new Date(), Session.getScriptTimeZone() || 'Europe/Amsterdam', 'dd-MM-yyyy HH:mm:ss');
+
+    const lastRow = dataSheet.getLastRow();
+    if (lastRow >= 2) {
+      const rows = dataSheet.getRange(2, 1, lastRow - 1, 11).getValues();
+      for (let i = 0; i < rows.length; i++) {
+        if (String(rows[i][0]).trim().toLowerCase() === cleanKey) {
+          const targetRow = i + 2;
+          // Maak vakken, afgevinkte taken en geblokkeerde momenten leeg in de rij
+          dataSheet.getRange(targetRow, 7, 1, 5).setValues([[
+            '[]',
+            '[]',
+            '{}',
+            '[]',
+            nowStr
+          ]]);
+          break;
+        }
+      }
+    }
+
+    logSheet.appendRow([
+      nowStr,
+      String(studentName || 'Student'),
+      contactKey,
+      'Alle gegevens gewist via prullenbakknop',
+      0,
+      0
+    ]);
+
+    return { success: true, clearedAt: nowStr };
   } catch (err) {
     return { success: false, error: err.message };
   }
