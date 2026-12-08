@@ -1,13 +1,4 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <base target="_top">
-  </head>
-  <body>
-    
-  </body>
-</html>
-<!DOCTYPE html>
 <html lang="nl">
 <head>
     <meta charset="UTF-8">
@@ -72,6 +63,27 @@
 
     <!-- IPHONE 16 APP SHELL -->
     <div id="iphone16-shell">
+
+        <!-- BEVESTIGINGSMELDING VOOR VERWIJDEREN (PRULLENBAK KNOP) -->
+        <div id="delete-confirm-modal" class="hidden fixed inset-0 bg-[var(--color-10-dark-red)]/65 backdrop-blur-xs z-50 flex items-center justify-center p-5">
+            <div class="bg-[var(--color-60-bg)] border-2 border-[var(--color-30-red)] rounded-3xl shadow-2xl w-full max-w-[345px] p-5 text-center fade-in">
+                <div class="w-12 h-12 rounded-2xl bg-[var(--color-30-red)]/15 text-[var(--color-30-red)] flex items-center justify-center mx-auto mb-3">
+                    <i data-lucide="trash-2" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-base font-extrabold text-[var(--color-10-dark-red)]">Gegevens verwijderen?</h3>
+                <p class="text-xs text-[var(--color-10-dark-red)]/80 mt-1.5 leading-relaxed">
+                    Weet je zeker dat je al je vakken, vrije momenten en planning wilt verwijderen? Dit kan niet ongedaan worden gemaakt.
+                </p>
+                <div class="grid grid-cols-2 gap-2.5 mt-5">
+                    <button type="button" onclick="closeDeleteModal()" class="py-3 px-4 rounded-2xl bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/30 text-[var(--color-10-dark-red)] font-bold text-xs active:bg-[var(--color-60-beige)] transition">
+                        Annuleren
+                    </button>
+                    <button type="button" onclick="confirmClearAllData()" class="py-3 px-4 rounded-2xl bg-[var(--color-30-red)] text-white font-bold text-xs shadow-sm active:bg-[var(--color-10-dark-red)] transition">
+                        Ja, verwijder
+                    </button>
+                </div>
+            </div>
+        </div>
 
         <!-- INLOGSCHERM OVERLAY (iPhone 16) -->
         <div id="login-screen" class="fixed inset-0 bg-[var(--color-10-dark-red)]/70 backdrop-blur-sm z-50 flex items-end justify-center">
@@ -170,7 +182,7 @@
                 </div>
             </div>
             <div class="flex items-center gap-1.5">
-                <button onclick="clearAllData()" class="p-2.5 text-[var(--color-10-dark-red)]/70 active:text-[var(--color-10-dark-red)] active:bg-[var(--color-60-beige)] rounded-xl transition" title="Alles wissen">
+                <button onclick="openDeleteModal()" class="p-2.5 text-[var(--color-10-dark-red)]/70 active:text-[var(--color-10-dark-red)] active:bg-[var(--color-60-beige)] rounded-xl transition" title="Alles wissen">
                     <i data-lucide="trash-2" class="w-4 h-4"></i>
                 </button>
                 <button onclick="logoutUser()" class="text-xs font-semibold text-[var(--color-10-dark-red)] bg-[var(--color-60-surface)] border border-[var(--color-30-red)]/25 active:bg-[var(--color-60-beige)] px-3 py-2 rounded-xl transition flex items-center gap-1.5 shadow-sm">
@@ -700,7 +712,6 @@
             if (userNameEl) userNameEl.textContent = nameVal;
 
             loadFromSpreadsheet(contactVal, nameVal, (foundExisting) => {
-                // Bewaar bijgewerkte profielinstellingen terug in de Sheet
                 userProfile.name = nameVal;
                 userProfile.contact = contactVal;
                 userProfile.notifications = notifVal;
@@ -1600,7 +1611,23 @@
             closeStudyTimer();
         }
 
-        function clearAllData() {
+        // Open en sluit bevestigingsmelding voor prullenbakknop
+        function openDeleteModal() {
+            const modal = document.getElementById('delete-confirm-modal');
+            if (modal) {
+                modal.classList.remove('hidden');
+                lucide.createIcons();
+            }
+        }
+
+        function closeDeleteModal() {
+            const modal = document.getElementById('delete-confirm-modal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        // Verwijder alle gegevens na bevestiging in de modal
+        function confirmClearAllData() {
+            closeDeleteModal();
             subjects = [];
             schedule = [];
             completedTasks.clear();
@@ -1610,8 +1637,27 @@
             closeStudyTimer();
             renderSubjects();
             renderBlockedDates();
-            generateSchedule(false, { sync: true, action: 'Alle gegevens gewist' });
-            showToast('Alle vakken en planningen zijn gewist.', 'info');
+            generateSchedule(false, { sync: false });
+
+            try {
+                localStorage.removeItem('planit_backup');
+            } catch (e) {}
+
+            if (isGasEnvironment) {
+                setSyncBadge('Wissen in Sheet...');
+                google.script.run
+                    .withSuccessHandler(() => {
+                        setSyncBadge('Sheet gewist');
+                    })
+                    .withFailureHandler(() => {
+                        setSyncBadge('Lokaal gewist');
+                    })
+                    .clearPlanitData(userProfile.contact, userProfile.name);
+            } else {
+                setSyncBadge('Lokaal gewist');
+            }
+
+            showToast('Al je vakken en planning zijn verwijderd.', 'info');
         }
 
         function formatDateISO(dateObj) {
