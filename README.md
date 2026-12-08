@@ -12,8 +12,8 @@ Sam, Curtis, Nadine ze willen hun examens inplannen en kunnen zien wanneer ze mo
 - [M) Uitleg en samenwerking](https://github.com/irisvanaken/Ethofloriris/issues/11)
 
 ## Zo gebruik je het
-1. [Waar begin je?]
-2. [Wat doe je en wat zie je daarna?]
+1. Je opent de app, vult naam en gegevens in. Dan wordt je doorgestuurd naar waar je je vakken kan toevoegen en je planning kan bekijken, je ziet dat je nog niks hebt ingevuld en ziet dat er dus nog geen vooruitgang is. Je klikt op vak toevoegen en vult al je examens in + de stof die je erbij moet leren. Ook kan je de zeggen dat het vak lastig is, waardoor de app langer of meer oefening geeft. Ook kan je zeggen hoeveel dagen van te voren je wilt leren, hoe lang per dag je kan en ook welke dagen je niet kan of tijdstippen je niet kan, dit allemaal ingevuld? Dan maakt de app een goede planning met kleurtjes en verschillende kleuren voor je examens.
+Als het tijd is om te leren kijk je hoeveel tijd je volgens de app moet leren en klik je op de timer om te starten met leren. Timer om? Dan vink je af wat je moest en ga je door naar het volgende. Zo zie je ondertussen je vooruitgang en ben je klaar voor de dag, vink je alles af en ga je de volgende dag precies zo verder. 
 
 ## Code en demo
 - [Broncode](https://github.com/TEAM/REPO)
